@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-28 16:49(台北時間)",
+ "asof": "2026-11-29 16:47(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2423,15 +2423,79 @@
   ]
  ],
  "threads": {
-  "note": "未登入只看得到各帳號個人頁最新幾篇;范特西慕斯 11/15 之後、NBA Fantasy Bible 11/25 之後沒有新貼文。",
+  "note": "未登入只看得到各帳號個人頁最新幾篇;灣區小市民 11/27 之後沒有新貼文。",
   "accounts": [
+   {
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DgT_Q_NE0L-",
+    "age": "11/29",
+    "time": "2026-11-29T04:37:42.000Z",
+    "sum": "11/29 爆走榜:C. White 37 分、Ware 30 分 13 籃板最亮眼,Sharpe、Dieng、Zubac 也上榜。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DgT_Q_YE_at",
+    "age": "11/29",
+    "time": "2026-11-29T04:37:42.000Z",
+    "sum": "11/29 爆胎榜:B. Miller 14 投 1 中最慘,A. Nembhard 15 投 3 中,Ament 8 投 0 中,Sarr 和 M. Brown Jr. 也上榜。"
+   },
+   {
+    "handle": "@fantasy.moose",
+    "label": "范特西慕斯",
+    "post": "/@fantasy.moose/post/DgT7ju6lShZ",
+    "age": "11/29",
+    "time": "2026-11-29T04:05:18.000Z",
+    "sum": "W7 上半部賽程:季中邀請賽讓不少賽程未定,建議 move 別太早用完,至少留 2 個防傷兵;勇士上半部只有 1 場,Melton 可以丟;Ja 可能明天回歸,並提醒留意 B2B 輪休。(他說的兩週合併不適用我們聯盟,ESPN 設定第 7 輪是單獨一週。)"
+   },
+   {
+    "handle": "@fantasy.moose",
+    "label": "范特西慕斯",
+    "post": "/@fantasy.moose/post/DgT7juBFXsR",
+    "age": "11/29",
+    "time": "2026-11-29T04:05:18.000Z",
+    "sum": "因為度假和私事停更兩週,預告下週恢復正常更新。"
+   },
+   {
+    "handle": "@nbafantasybible",
+    "label": "NBA Fantasy Bible",
+    "post": "/@nbafantasybible/post/DgTz-0DkYir",
+    "age": "11/29",
+    "time": "2026-11-29T02:59:06.000Z",
+    "sum": "Brandon Miller 對籃網 14 投 1 中只拿 4 分,三分 7 投全失,但正負值 +12 是全隊最高。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "fantasytaiwan",
+    "post": "/@fantasytaiwanbaseball/post/DgSmPqEjwko",
+    "age": "11/28",
+    "time": "2026-11-28T15:39:49.000Z",
+    "sum": "Kyrie 輪休,Flagg 打出全能數據領漲;上漲名單還有 Quickley、Luka、Jokić,下跌有 George、LaRavia、Draymond、Okongwu。"
+   },
+   {
+    "handle": "@nbafantasybible",
+    "label": "NBA Fantasy Bible",
+    "post": "/@nbafantasybible/post/DgSk0FUkfa4",
+    "age": "11/28",
+    "time": "2026-11-28T15:27:21.000Z",
+    "sum": "美國時間週六、週日背靠背的只有魔術,可以考慮 Suggs、da Silva,Anthony Black 出賽成疑;獨行俠這兩天都沒比賽,12 隊聯盟不必硬留他們的邊緣球員。"
+   },
+   {
+    "handle": "@nbafantasybible",
+    "label": "NBA Fantasy Bible",
+    "post": "/@nbafantasybible/post/DgSkbIFgo18",
+    "age": "11/28",
+    "time": "2026-11-28T15:23:59.000Z",
+    "sum": "Nurkic 本季首戰就先發,在時間限制下打 18 分鐘,拿 5 分 6 籃板 11 助攻;作者認為 12 隊以上的聯盟都該撿。"
+   },
    {
     "handle": "@fantasy_baskets_",
     "label": "范特西籃球",
     "post": "/@fantasy_baskets_/post/DgR0cWvmsu-",
     "age": "11/28",
     "time": "2026-11-28T08:24:39.000Z",
-    "sum": "11/28 爆胎組:Maxey 3 投 13 中、Okongwu 三分 7 投全失,Garland 8 失誤、PG 6 失誤。"
+    "sum": "11/28 爆胎組:Maxey 13 投 3 中、Okongwu 三分 7 投全失,Garland 8 次失誤、Paul George 6 次失誤,Pritchard 外線也沒手感。"
    },
    {
     "handle": "@fantasy_baskets_",
@@ -2439,7 +2503,7 @@
     "post": "/@fantasy_baskets_/post/DgRzyAqGh7Y",
     "age": "11/28",
     "time": "2026-11-28T08:18:52.000Z",
-    "sum": "11/28 爆發組:Flagg 5 抄 4 鍋、Quickley 24 分 10 板 14 助大三元、Murray 36 分、Murphy 6 抄。"
+    "sum": "11/28 爆發組:Flagg 攻守全能,Quickley 大三元還有 5 個進攻籃板,Murray 36 分 3 抄截,Giannis 拿下 20+20。"
    },
    {
     "handle": "@w.g_balls",
@@ -2447,23 +2511,7 @@
     "post": "/@w.g_balls/post/DgRsC8qE95S",
     "age": "11/28",
     "time": "2026-11-28T07:11:17.000Z",
-    "sum": "11/28 爆走榜:Murray 36 分領銜,Flagg、Barnes 各 34 分,Booker、Luka 也有 31 分。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "微尬.Balls",
-    "post": "/@w.g_balls/post/DgRsDZck4pY",
-    "age": "11/28",
-    "time": "2026-11-28T07:11:20.000Z",
-    "sum": "續篇:Quickley 大三元、Giannis 22 分 23 板、Tatum 20 分 9 板 5 抄。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "微尬.Balls",
-    "post": "/@w.g_balls/post/DgRsD76kzQi",
-    "age": "11/28",
-    "time": "2026-11-28T07:11:25.000Z",
-    "sum": "11/28 爆胎榜:Maxey、Siakam、Kuzma、Okongwu 命中率都很差,Paul George 6 失誤。"
+    "sum": "11/28 爆走榜:J. Murray 36 分領銜,Flagg、S. Barnes 各 34 分,Booker、Dončić 也都有 31 分。"
    },
    {
     "handle": "@emilyca95112",
@@ -2471,7 +2519,7 @@
     "post": "/@emilyca95112/post/DgO3mB9EQsO",
     "age": "11/27",
     "time": "2026-11-27T04:54:28.000Z",
-    "sum": "感恩節休兵,分享 Cooper Flagg 小時候跟前大學球員媽媽單挑的故事,非 fantasy 內容。"
+    "sum": "感恩節沒比賽,聊 Flagg 和打過 NCAA 的媽媽從小單挑的故事,沒有 fantasy 資訊。"
    },
    {
     "handle": "@fantasy_baskets_",
@@ -2479,7 +2527,7 @@
     "post": "/@fantasy_baskets_/post/DgOw1cXGhPm",
     "age": "11/27",
     "time": "2026-11-27T03:55:24.000Z",
-    "sum": "發問有沒有人隊上同時有圖中其中兩名球員(內容在圖片裡,未登入看不到是誰)。"
+    "sum": "問大家隊上有沒有同時擁有其中兩位球員;名單應該在圖片裡,文字看不到是哪些人。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
@@ -2487,71 +2535,15 @@
     "post": "/@fantasytaiwanbaseball/post/DgNQ3C3DxOO",
     "age": "11/26",
     "time": "2026-11-26T13:56:46.000Z",
-    "sum": "拿快 42 歲還打出大三元的 LeBron 對比表現平平的 McCain。"
-   },
-   {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "fantasytaiwan",
-    "post": "/@fantasytaiwanbaseball/post/DgK_Pp6j6Rr",
-    "age": "11/26",
-    "time": "2026-11-25T16:44:21.000Z",
-    "sum": "只有 3 場的一天 Tatum 獨拿 66.2 積分;漲 Tatum、AD,跌 Anthony Black、Suggs。"
-   },
-   {
-    "handle": "@nbafantasybible",
-    "label": "NBA Fantasy Bible",
-    "post": "/@nbafantasybible/post/DgKxhIMlcYi",
-    "age": "11/25",
-    "time": "2026-11-25T14:44:26.000Z",
-    "sum": "Yahoo 11/25 最多人加:Mikel Brown Jr.、De'Andre Hunter、Burries 前三,Bassey 排第 7。"
-   },
-   {
-    "handle": "@nbafantasybible",
-    "label": "NBA Fantasy Bible",
-    "post": "/@nbafantasybible/post/DgKxlpkEnMT",
-    "age": "11/25",
-    "time": "2026-11-25T14:45:04.000Z",
-    "sum": "Yahoo 11/25 最多人丟:Aaron Gordon、Risacher、Coulibaly 居前,Cam Johnson、da Silva 也在榜上。"
-   },
-   {
-    "handle": "@nbafantasybible",
-    "label": "NBA Fantasy Bible",
-    "post": "/@nbafantasybible/post/DgGmm5bkfX_",
-    "age": "11/24",
-    "time": "2026-11-23T23:52:07.000Z",
-    "sum": "Boozer 至少缺 4 週、Jerami Grant 至少 2 週、GG Jackson 至少 3 個月;受益名單有 Hendricks、Stewart。"
+    "sum": "稱讚快 42 歲的 LeBron 又拿大三元,並拿 22 歲的 McCain 做對比。"
    },
    {
     "handle": "@emilyca95112",
     "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DgEwJRZm-_3",
-    "age": "11/23",
-    "time": "2026-11-23T06:36:58.000Z",
-    "sum": "W6 預覽:感恩節少一天,週二、週六適合補人;Boozer 缺陣可看 Stewart、Hendricks 的分鐘。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DgEwJtYG1Do",
-    "age": "11/23",
-    "time": "2026-11-23T06:37:01.000Z",
-    "sum": "續篇:Kawhi 左膝至少再缺一週、Mobley 連缺 5 場、McCollum 4 週後才重新評估。"
-   },
-   {
-    "handle": "@fantasy.moose",
-    "label": "范特西慕斯",
-    "post": "/@fantasy.moose/post/DfwHNY8FVw8",
-    "age": "11/15",
-    "time": "2026-11-15T06:14:27.000Z",
-    "sum": "W5 賽程:輪替大致穩定,建議衝滿場次,用 2 到 3 次異動拿 5 到 6 場。"
-   },
-   {
-    "handle": "@fantasy.moose",
-    "label": "范特西慕斯",
-    "post": "/@fantasy.moose/post/DftqPDnlZTP",
-    "age": "11/14",
-    "time": "2026-11-14T07:22:48.000Z",
-    "sum": "傷兵潮替代名單,把持有率低於 70% 的球員分三級(Jenkins、Melton、Holiday 等列最高級)。"
+    "post": "/@emilyca95112/post/DgJchiekfUD",
+    "age": "11/25",
+    "time": "2026-11-25T02:21:43.000Z",
+    "sum": "分享 Yahoo Fantasy 的「皓哥內戰」;文字只有標題,看不到其他細節。"
    }
   ],
   "search": [],
@@ -3622,18 +3614,23 @@
  "todo": [
   {
    "lv": "先做",
-   "t": "週六打完後把 Burries 換成週日有比賽的人",
-   "d": "週日我方健康有比賽的只有 7 人(Cade、KPJ 回不回得來還要看賽前名單),先發一定有空格。Burries 的 MIL 週六有打、週日沒比賽,打完週六再丟最划算,換一個週日有比賽的非 C 自由球員,例如 Collin Gillespie(PHX 週日有比賽,下週還有 3 場)。C 已經 4 人,Nurkic、Vucevic 這類 C 只能換掉 C。本週還能加 4 次,額度不會累積到下週,落後幅度見本週局勢。"
+   "t": "週日開打前補人:先看 KPJ 打不打,再決定丟誰",
+   "d": "本週還能加 3 次,額度不會帶到下週。我方週日健康或 DTD 的只有 8 人,先發空 G、F 兩格(KPJ 可以移到 G,空出 UTIL,所以補後衛也排得進去)。KPJ 本季還沒打過,如果賽前確定不打,優先丟他,留下近 7 場 30.2、上場時間在增加的 Burries(MIL 週日沒比賽)。KPJ 會打才改丟 Burries。首選是自由球員 Gillespie 或 Dunn,兩人週日有比賽、下週各 3 場。Thybulle 在 waiver,要等處理,不適合拿來補週日。"
+  },
+  {
+   "lv": "建議",
+   "t": "要不要補第二人,看 Mobley 和 Morant 的賽前名單",
+   "d": "兩人都還標 OUT,但預計 11/29 回歸,試算沒有把他們算進去。兩人都打的話 10 格剛好填滿,多補的人只能取代最弱的先發;有人確定不打,再用第二次額度。兩人回歸後先確認已經從板凳排進先發。落後幅度見本週局勢。Melton 週日可以只租一天,但 GS 下週排程目前只有 1 場,長期優先度低於 Gillespie、Dunn。"
   },
   {
    "lv": "留意",
-   "t": "Vucevic 本季平均很低,加之前先確認狀況",
-   "d": "增補首選 Vucevic 有 2 場,但本季平均只有 10.1,近 7 場 24、上季 32,差距很大,可能是剛傷癒或上場時間還在拉。若要用他換 Bassey,先看週六的上場時間;Bassey 週日 GS 也有比賽,換了只是同一格換人。"
+   "t": "Kawhi 預計 12/3 回歸,下週要先想好讓出誰的位置",
+   "d": "Kawhi 現在在 IR,回歸後要移回一般名單,就得空出一格。Cade(預計 11/30)、Mobley、Morant 本來就佔一般名額,回來不用丟人。今天補進來的人和 KPJ、Burries 放在一起比,下週留表現好的。C 已經 4 人,想加有 C 資格的球員只能換掉 C。"
   },
   {
    "lv": "留意",
-   "t": "對手週末在洗場次,傷兵只有 Duren 確定缺週日",
-   "d": "對手 11/28 一口氣撿了 Buddy Hield、Jalen Green,週日有 10 人有比賽。Anunoby、LaVine 都標 11/29 回歸,只有 Duren 預計 11/30 才回來,別把對手缺人算進追分本錢。"
+   "t": "對手週日有 10 人,別指望他缺人",
+   "d": "對手 11/29 又撿了 Kenrich Williams(丟 Saddiq Bey)。LaVine 是 DTD、Anunoby 是 OUT,兩人都預計 11/29 回歸;Duren 預計 11/30 才回來。我方 Quickley 也是 DTD,開打前要確認,不能上就把這一格也算進要補的人數。"
   }
  ],
  "autoAsof": "2026/11/29 16:45:34",
@@ -3646,7 +3643,7 @@
   "oppScore": 1010
  },
  "handAsof": {
-  "todo": "2026-11-28",
-  "threads": "2026-11-28"
+  "todo": "2026-11-29",
+  "threads": "2026-11-29"
  }
 }
