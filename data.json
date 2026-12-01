@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30 16:48(台北時間)",
+ "asof": "2026-12-01 16:48(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2406,8 +2406,48 @@
   ]
  ],
  "threads": {
-  "note": "未登入只看得到各帳號個人頁最新幾篇;范特西慕斯 11/29 之後沒有新貼文。各帳號的「第 7 週」場次統計方式不同,本站以 ESPN 賽程為準。",
+  "note": "未登入只看得到各帳號個人頁最新幾篇。昨天更新後有新貼文的是范特西籃球、fantasytaiwan 和微尬.Balls;范特西慕斯和 NBA Fantasy Bible 停在 11/29,灣區小市民停在 11/30。各帳號的「第 7 週」場次統計方式不同,本站以 ESPN 賽程為準。",
   "accounts": [
+   {
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DgZS53kk6mk",
+    "age": "12/1",
+    "time": "2026-12-01T06:05:30.000Z",
+    "sum": "12/1 爆走榜:J. Collins 33 分、C. White 32 分、SGA 31 分領銜,Jokić 28 分 18 籃板;你的 Tatum 22 分 7 籃板 10 助攻 3 抄截也上榜,另外有 I. Joe、Dieng。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DgZS6beEz1P",
+    "age": "12/1",
+    "time": "2026-12-01T06:05:35.000Z",
+    "sum": "12/1 爆胎榜:Smart 10 投 1 中、Reaves 19 投 6 中、Kyrie 11 投 3 中,KD 15 分但有 6 失誤,D. Hunter 9 投 2 中、5 失誤,連兩天上榜。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "fantasytaiwan",
+    "post": "/@fantasytaiwanbaseball/post/DgXeJkoEyLF",
+    "age": "11/30",
+    "time": "2026-11-30T13:05:17.000Z",
+    "sum": "同隊的 Wembanyama 82.5 分、Fox 只有 3.5 分(該帳號的計分);上漲還有 Barnes、Giannis、Dosunmu,下跌還有 Hunter、McDaniels。傷病資訊在圖片裡,文字看不到。"
+   },
+   {
+    "handle": "@fantasy_baskets_",
+    "label": "范特西籃球",
+    "post": "/@fantasy_baskets_/post/DgXGHJ-mkSe",
+    "age": "11/30",
+    "time": "2026-11-30T09:35:15.000Z",
+    "sum": "Dosunmu 本季場均 19.2 分,命中率 53%、三分 48%、罰球 89%,三項相加超過 180。"
+   },
+   {
+    "handle": "@fantasy_baskets_",
+    "label": "范特西籃球",
+    "post": "/@fantasy_baskets_/post/DgXBgq3Gpkp",
+    "age": "11/30",
+    "time": "2026-11-30T08:55:02.000Z",
+    "sum": "11/30 爆胎組:D. Hunter 15 投 1 中、S. Bey 11 投 1 中,J. McDaniels、Fox、Ingram 也上榜;你的 Murray 18 分,但 19 投 7 中、三分 5 投全失。"
+   },
    {
     "handle": "@fantasy_baskets_",
     "label": "范特西籃球",
@@ -2449,14 +2489,6 @@
     "sum": "11/30 爆走榜:斑馬 40 分 7 阻攻、S. Barnes 41 分、Dončić 38 分領銜,Nurkic 靠 13 籃板 13 助攻的大三元上榜。"
    },
    {
-    "handle": "@w.g_balls",
-    "label": "微尬.Balls",
-    "post": "/@w.g_balls/post/DgWqsnRE3Os",
-    "age": "11/30",
-    "time": "2026-11-30T05:35:41.000Z",
-    "sum": "11/30 爆胎榜:D. Hunter 15 投 1 中、S. Bey 11 投 1 中,Fox 只拿 2 分,J. McDaniels 13 投 3 中,H. Gonzalez 掛蛋。"
-   },
-   {
     "handle": "@fantasytaiwanbaseball",
     "label": "fantasytaiwan",
     "post": "/@fantasytaiwanbaseball/post/DgVK4XeG2BP",
@@ -2486,31 +2518,7 @@
     "post": "/@nbafantasybible/post/DgU-zvaEYnc",
     "age": "11/29",
     "time": "2026-11-29T13:52:57.000Z",
-    "sum": "W7 背靠背:週四起沒有球隊打背靠背,這週 streaming 不好操作;各隊名單應該在圖片裡,文字看不到。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "微尬.Balls",
-    "post": "/@w.g_balls/post/DgU4U0eE9se",
-    "age": "11/29",
-    "time": "2026-11-29T12:56:18.000Z",
-    "sum": "W7 背靠背整理(台灣時間):週三、週四最多,有老鷹、溜馬、76 人、太陽、暴龍等 9 隊;四五、五六、六日都沒有背靠背。"
-   },
-   {
-    "handle": "@fantasy_baskets_",
-    "label": "范特西籃球",
-    "post": "/@fantasy_baskets_/post/DgUwDvUGhWA",
-    "age": "11/29",
-    "time": "2026-11-29T11:44:03.000Z",
-    "sum": "恭喜從開季抱到現在的玩家,接下來要看 Turner 的傷勢;文字沒有點名是哪位球員。"
-   },
-   {
-    "handle": "@fantasy_baskets_",
-    "label": "范特西籃球",
-    "post": "/@fantasy_baskets_/post/DgUvlCRmp6w",
-    "age": "11/29",
-    "time": "2026-11-29T11:39:52.000Z",
-    "sum": "11/29 爆胎組:B. Miller 14 投 1 中,McCain 三分 10 投 1 中,Sarr 12 投 3 中,Hartenstein 只拿 2 分但有 12 籃板。"
+    "sum": "W7 背靠背:週四起沒有球隊打背靠背,這週 streaming 不好操作;文字沒有列出各隊名單。"
    },
    {
     "handle": "@fantasy.moose",
@@ -3644,23 +3652,23 @@
  "todo": [
   {
    "lv": "先做",
-   "t": "要補人先丟 KPJ,不要照試算丟 Lendeborg",
-   "d": "試算會換掉 Lendeborg,只是因為 GS 本週剩 1 場;他本季平均 32.1,GS 下週(12/7–12/13)又有 3 場,為了這週丟掉划不來。試算只比較健康的球員,沒有把 KPJ 列進去。KPJ 本季還沒打過,ESPN 標 OUT、預計 12/2 回歸,ORL 本週也只有 2 場,名額先從他讓出來。Nurkic 剛拿大三元,UTAH 本週 3 場,要留。"
+   "t": "KPJ 先留到週三,要補人改丟 Burries",
+   "d": "昨天建議先丟 KPJ,今天改了:他從 OUT 變成 DTD,ESPN 預計 12/2 回歸,ORL 當天就有比賽(@DAL)。試算說換掉他能多 43.7 分,是高估的:他本季還沒打,預估的 13 分是把兩個 0 和去年平均 39 一起平均出來的。Burries 本季 20.9、近 7 場 25.4,MIL 本週剩 2 場(12/2、12/6),丟他損失較小。但他和 Gillespie 的預估場均差不多,換人主要只是多打 1 場。如果 KPJ 週三沒打,再考慮丟他。他缺陣的原因標示為非傷病,回歸日只是 ESPN 的預估,賽前要再確認。"
   },
   {
    "lv": "建議",
-   "t": "週一開打前先補一人,Marshall 比 Dieng 穩",
-   "d": "對手的人數優勢集中在週一到週三,早補才吃得到場次,落後幅度見本週局勢。Marshall(DAL)打週一、週三、週五,本季 21.4、近 7 場 26.7,比較穩定。Dieng(MIL)試算排第一,但近 7 場 54 和本季 9.1 差太多,比較像小樣本;Turner 預計 12/2 回歸,他的上場時間也可能變少,適合當賭上限的選擇。兩人都是自由球員,加了立刻生效。Caleb Martin 是 DTD,先不考慮。如果補 Marshall,週五打完可以再換成週日有比賽的人(例如 PHX 的 Gillespie,如果還在)。本週能加 7 次,但能放心丟的人不多,至少留 2 次應付傷兵。"
+   "t": "週二開打前補人:Gillespie 或 Wiggins,看你要不要再換一次",
+   "d": "週二你有 6 個健康的人出賽,先發還有空位。兩人都是自由球員,加了立刻生效。Gillespie(PHX)打 12/1、12/2、12/6,預估場均 23.2 較高,適合補了就不再動。Wiggins(ATL)打 12/1、12/2、12/4,預估 21.5,週五打完可以再換成週日有比賽的人,同一個名額能打 4 場,但要用 2 次加人。本週 7 次都還沒用,次數夠,問題是能放心丟的人不多,至少留 2 次應付傷兵。扣掉 OUT 的球員,週二對手出賽 8 人、你 6 人,週四你 2 人、對手 1 人,週五和週日一樣多;落後幅度見本週局勢。"
   },
   {
    "lv": "留意",
-   "t": "下週場次還沒排完,先別因為「只剩 1 場」丟 Okongwu",
-   "d": "週五、週六有比賽的 8 隊(DAL、SA、ATL、PHI、BOS、DET、MEM、POR)是 NBA Cup 八強。Threads 的賽程整理說後續賽程還沒定,目前資料裡這 8 隊下週都只有 0 到 1 場,之後可能會增加。下週試算常叫你換掉 Okongwu(ATL),Maxey、Tatum、Cade、Morant 的下週場次也可能被低估。等賽程公布後再決定下週要留誰。"
+   "t": "Kawhi 的預計回歸改到 12/7,IR 名額下週一前要想好",
+   "d": "Kawhi 的預計回歸日從 12/3 改成 12/7,TOR 週三打完後,下一場正好是 12/7,這週不用為他讓位。ESPN 一般規則下,IR 裡的球員不再符合 IR 資格時,要先處理好才能加人,所以想補人就在他的狀態改變之前做完。他回來時要空出一個一般名額,先看 KPJ 週三有沒有打,再從 KPJ、Burries(或這週補進來的人)之中選一個。Boozer 預計 12/21 才回來,另一個 IR 名額暫時不會空出來。"
   },
   {
    "lv": "留意",
-   "t": "Kawhi 這週回來也沒比賽,先想好 IR 名額",
-   "d": "Kawhi 預計 12/3 回歸,但 TOR 週三(12/2)打完後,目前下一場是 12/7,不用為了這週的場次急著讓位。要注意的是,ESPN 一般規則下,IR 裡的球員一旦不再符合 IR 資格,要先處理好才能加人,所以想補人就在他的狀態改變之前做完。Cade 和 Mobley 都佔一般名額,回來不用丟人。Cade 雖然標預計 11/30 回歸,目前還是 OUT,補人時先別把他算進週一的戰力。對手的 Avdija、Powell 也都預計 12/1 回歸。"
+   "t": "下週試算叫你丟 Okongwu,先不要照做",
+   "d": "下週試算的前幾名(Claxton、Melton、Oubre)都是換掉 Okongwu,主要因為 ATL 目前下週只排了 1 場(12/12)。Threads 的賽程整理說 NBA Cup 淘汰賽球隊的後續賽程多半未定,ATL 之後可能會增加比賽。你陣容裡 PHI、BOS、DET、POR 的球員,下週目前也都只有 1 場,可能同樣被低估。Okongwu 近 7 場 17,確實在降溫,但本季 28.5、去年 31.6,等賽程公布再決定。另外你的 C 資格已經滿 4 人,要補有 C 資格的人,只能換掉現有的 C。"
   }
  ],
  "autoAsof": "2026/12/1 16:46:02",
@@ -3673,7 +3681,7 @@
   "oppScore": 999
  },
  "handAsof": {
-  "todo": "2026-11-30",
-  "threads": "2026-11-30"
+  "todo": "2026-12-01",
+  "threads": "2026-12-01"
  }
 }
