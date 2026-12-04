@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03 16:47(台北時間)",
+ "asof": "2026-12-04 16:48(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2426,12 +2426,28 @@
   "note": "6 個追蹤帳號都已讀取(未登入,只看得到個人頁最新幾篇)。",
   "accounts": [
    {
-    "handle": "@fantasy_baskets_",
-    "label": "范特西籃球",
-    "post": "/@fantasy_baskets_/post/DgeoZvlmjqZ",
-    "age": "12/3",
-    "time": "2026-12-03T07:49:34.000Z",
-    "sum": "灰狼靠第四節大爆發逆轉。"
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DghFE-gE4X9",
+    "age": "12/4",
+    "time": "2026-12-04T06:38:37.000Z",
+    "sum": "12/4 爆走榜:字母哥 29 分 13 籃板、Avdija 27 分 8 籃板 10 助攻、Scoot Henderson 26 分、Dybantsa 25 分 14 籃板。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DghFFkOE5iS",
+    "age": "12/4",
+    "time": "2026-12-04T06:38:42.000Z",
+    "sum": "12/4 爆胎榜:Buzelis 4-15、Wiggins 8 分、Nurkic 1-5 只有 5 分、Tyson 1-10。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "fantasytaiwan",
+    "post": "/@fantasytaiwanbaseball/post/DgflYkSk3rt",
+    "age": "12/4",
+    "time": "2026-12-03T16:42:26.000Z",
+    "sum": "調侃 Brandon Miller 這季跟前幾季判若兩人。"
    },
    {
     "handle": "@fantasy_baskets_",
@@ -2439,23 +2455,15 @@
     "post": "/@fantasy_baskets_/post/DgeoPKfGl8S",
     "age": "12/3",
     "time": "2026-12-03T07:48:07.000Z",
-    "sum": "12/3 爆胎組:Mikal Bridges 三分 4/16、Brunson 手感低迷、Ryan Rollins 13 分 4 失誤等。"
+    "sum": "12/3 爆胎組:Mikal Bridges 三分 4/16、Brunson 手感低迷、Ryan Rollins 13 分 4 失誤。"
    },
    {
-    "handle": "@w.g_balls",
-    "label": "微尬.Balls",
-    "post": "/@w.g_balls/post/DgegrEikzVW",
+    "handle": "@fantasy_baskets_",
+    "label": "范特西籃球",
+    "post": "/@fantasy_baskets_/post/DgeoFr7Gv1U",
     "age": "12/3",
-    "time": "2026-12-03T06:42:01.000Z",
-    "sum": "12/3 爆走榜:Luka 45 分大三元、Murray 39 分、Maxey 26 分 11 籃板 7 助攻 4 抄截、Kel'el Ware 也上榜。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "微尬.Balls",
-    "post": "/@w.g_balls/post/DgegrhXky1C",
-    "age": "12/3",
-    "time": "2026-12-03T06:42:05.000Z",
-    "sum": "12/3 爆胎榜:Kris Murray、Mikal Bridges、NAW、Strus 等投籃大失準。"
+    "time": "2026-12-03T07:46:49.000Z",
+    "sum": "12/3 爆發組:Luka 45 分大三元加 5 抄截、Bones Hyland 8 記三分 32 分、Brook Lopez 26 分 11 籃板。"
    },
    {
     "handle": "@fantasy.moose",
@@ -2463,7 +2471,7 @@
     "post": "/@fantasy.moose/post/DgeVGX0mlN6",
     "age": "12/3",
     "time": "2026-12-03T05:00:54.000Z",
-    "sum": "坦隊專題第一篇:今年樂透制度改了,墊底隊比較不會擺爛到底;關機潮多在明星賽後,建議第 15 週前先賣掉高風險老將。"
+    "sum": "坦隊系列第一篇:樂透改制後爛隊比較不會擺爛到底,季後賽提早一週開打就夠;關機潮多在明星賽後,老將比新秀約風險高。"
    },
    {
     "handle": "@emilyca95112",
@@ -2471,7 +2479,7 @@
     "post": "/@emilyca95112/post/Dgd4JUrEcWy",
     "age": "12/3",
     "time": "2026-12-03T00:47:53.000Z",
-    "sum": "轉 Shams:活塞 Duren 復健時又扭傷腳踝,至少再缺一週。"
+    "sum": "轉 Shams:Duren 復健中練球扭到腳踝,至少再缺一週。"
    },
    {
     "handle": "@nbafantasybible",
@@ -2479,7 +2487,7 @@
     "post": "/@nbafantasybible/post/Dgct9ZCEazc",
     "age": "12/2",
     "time": "2026-12-02T13:59:41.000Z",
-    "sum": "Yahoo 12/2 熱門加入:Dieng、Caruso、Isaiah Joe、Barlow、Achiuwa 居前。"
+    "sum": "Yahoo 12/2 被加最多:Ousmane Dieng、Caruso、Isaiah Joe、Barlow、Achiuwa、Ryan Rollins 等。"
    },
    {
     "handle": "@nbafantasybible",
@@ -2487,7 +2495,7 @@
     "post": "/@nbafantasybible/post/DgcuBgCEv1d",
     "age": "12/2",
     "time": "2026-12-02T14:00:15.000Z",
-    "sum": "Yahoo 12/2 熱門釋出:Hield、Cissoko、Bassey、Claxton、Melton,Scoot Henderson 也在榜上。"
+    "sum": "Yahoo 12/2 被丟最多:Buddy Hield、Cissoko、Bassey、Claxton、Melton、Scoot Henderson 等。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
@@ -2495,23 +2503,7 @@
     "post": "/@fantasytaiwanbaseball/post/Dgcqp2fk6f0",
     "age": "12/2",
     "time": "2026-12-02T13:30:45.000Z",
-    "sum": "討論 Haliburton 回歸溜馬,對 fantasy 陣容的影響。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "微尬.Balls",
-    "post": "/@w.g_balls/post/DgcE5Dxic5-",
-    "age": "12/2",
-    "time": "2026-12-02T08:00:47.000Z",
-    "sum": "W7(合併到 12/13)場次更正:鵜鶘、暴龍 7 場最多,獨行俠、馬刺只有 4 場。"
-   },
-   {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "fantasytaiwan",
-    "post": "/@fantasytaiwanbaseball/post/DgaMNQfE8yl",
-    "age": "12/1",
-    "time": "2026-12-01T14:26:14.000Z",
-    "sum": "漲跌榜:漲 Vassell、Castle、Zion(賽季新高 34 分);跌 Jenkins、Durant、Reaves。"
+    "sum": "Haliburton 回歸溜馬,問他能不能救你這季的 fantasy。"
    },
    {
     "handle": "@emilyca95112",
@@ -2519,15 +2511,7 @@
     "post": "/@emilyca95112/post/DgWuf8OEeYG",
     "age": "11/30",
     "time": "2026-11-30T06:08:55.000Z",
-    "sum": "W7 預覽:週四到週六適合補人,拓荒者是唯一週四、週六都有比賽的球隊。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DgWuf7xEeoQ",
-    "age": "11/30",
-    "time": "2026-11-30T06:08:55.000Z",
-    "sum": "拓荒者輪替:Morant 回歸後 Cissoko 仍先發,但 Avdija 或 Lillard 回來後他的分鐘可能被壓縮。"
+    "sum": "W7 預覽:週四到週六適合補人,活塞缺 Cade 後 Jenkins、Isaiah Joe 機會增加;拓荒者 Cissoko 跟 Morant 同時先發。"
    },
    {
     "handle": "@fantasy.moose",
@@ -2535,7 +2519,7 @@
     "post": "/@fantasy.moose/post/DgT7ju6lShZ",
     "age": "11/29",
     "time": "2026-11-29T04:05:18.000Z",
-    "sum": "W7 上半部賽程:季中盃淘汰賽加上合併週,建議不要太早用完 move、至少留 2 個防傷兵;老鷹、76 人週二到週五有 3 場。"
+    "sum": "W7 上半部賽程:合併週建議留 2 個 move 防傷兵,只有老鷹、76 人週二到週五有 3 場。(Yahoo 合併週,我們聯盟不適用)"
    }
   ],
   "search": [],
@@ -3606,23 +3590,23 @@
  "todo": [
   {
    "lv": "先做",
-   "t": "本週還剩 6 次加人、4 個比賽日,落後幅度見本週局勢,額度全部用掉",
-   "d": "Cade 要到 12/5 才回、Mobley 整週不能打,目前等於少兩個人。週四到週日每天都可以換人,留著額度到下週也不會累積。"
+   "t": "本週剩 3 個比賽日、還能加 6 次,只輪換 Burries、Buzelis 這兩格",
+   "d": "目前實際落後 264 分(見本週局勢),對手 Garland、VanVleet 預計 12/6 回歸,差距不容易追回。額度不會累積到下週,用掉沒有損失,但不要為了追分丟掉 Okongwu、Morant 這類有長期價值的人;兩個低產出位置每天輪流換有比賽的自由球員就好。我們 ESPN 這週到週日結束,Threads 說的「合併到 12/13」是 Yahoo 預設聯盟。"
   },
   {
    "lv": "建議",
-   "t": "Tyson(自由球員)先加,Scoot Henderson 另外送 waiver",
-   "d": "只剩 4 天,自由球員加了立刻生效比較划算;Scoot 在 waiver 要等處理,拓荒者週四、週六都有比賽,處理完還趕得上週六那場。兩人都換 Burries 這類低產出的位置。"
+   "t": "用本週多的額度先送 waiver 搶下週的人:Tre Jones、Kelly Oubre Jr.",
+   "d": "兩人今天(12/4)分別被原住民山莊、桃園台啤永豐雲豹丟出,現在在 waiver;下週都打 3 場,都在下週 streaming 名單前五。今天申請、處理完算本週的額度,不會吃掉下週的 7 次。"
+  },
+  {
+   "lv": "留意",
+   "t": "Buzelis、Nurkic 12/4 都上了爆胎榜",
+   "d": "Buzelis 4-15 拿 16 分,Nurkic 1-5 只有 5 分(微尬.Balls 整理)。Buzelis 剛撿一天,先別急著判死;Nurkic 持有率只有 45.6%,下週若要換有 3 場的 C(例如 Poeltl),先換他而不是 Okongwu。C 資格目前已滿 4 人。"
   },
   {
    "lv": "建議",
    "t": "12/7 Kawhi 回歸後,把 Mobley 換進 IR",
-   "d": "IR 兩格目前是 Boozer(12/21)和 Kawhi(12/7)。Kawhi 一移出,Mobley(預計 12/10 回歸)就能進 IR,空出一個正式名額給下週 stream。"
-  },
-  {
-   "lv": "留意",
-   "t": "Threads 說第 7 週合併到 12/13,我們聯盟不是",
-   "d": "Yahoo 預設聯盟合併兩週,我們 ESPN 這週到週日就結束,12/7 開始新的一週、額度重算,不用照他們的建議省 move。"
+   "d": "Mobley 預計 12/10 才回,現在占著 PF 正式名額。IR 兩格是 Boozer(12/21)和 Kawhi(12/7),Kawhi 一移出就把 Mobley 放進去,多一格給下週 stream。Quickley 也標 DTD 到 12/7。"
   }
  ],
  "autoAsof": "2026/12/4 16:46:04",
@@ -3635,7 +3619,7 @@
   "oppScore": 999
  },
  "handAsof": {
-  "todo": "2026-12-03",
-  "threads": "2026-12-03"
+  "todo": "2026-12-04",
+  "threads": "2026-12-04"
  }
 }
