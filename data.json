@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-06 14:47(台北時間)",
+ "asof": "2026-12-07 16:36(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2354,15 +2354,71 @@
   ]
  ],
  "threads": {
-  "note": "w.g_balls、Emily 提到的「Week 7 兩週合併到 12/13」是 Yahoo 預設聯盟;本聯盟 ESPN 設定仍是每週一個對戰,本週到週日結束。",
+  "note": "Emily、w.g_balls 說的「週一～週日、合併週」是 Yahoo 預設聯盟;本聯盟 ESPN 每週一個對戰。NBA Cup 冠軍賽不計入 fantasy 成績。",
   "accounts": [
    {
     "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DgmOAL8hJGS",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DgoppASE1QE",
+    "age": "12/7",
+    "time": "2026-12-07T05:12:47.000Z",
+    "sum": "12/7 爆走榜:AD 37 分 16 板、Wagner、Brunson 各 37 分、Sengun 35-12-8、Jokić 大三元;爆胎榜有 Harden 4-17、Garland 8 失誤。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DgoV_NnE3qn",
+    "age": "12/7",
+    "time": "2026-12-07T02:21:04.000Z",
+    "sum": "下半週場次:BKN、CHA、CHI、GSW、MIA、NOP、TOR 打 4 場,CLE、DAL、DEN、LAC、LAL、OKC、POR、SAC、SAS 只有 2 場(Yahoo 合併週的算法)。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "微尬.Balls",
+    "post": "/@w.g_balls/post/DgoV_w_k5k_",
+    "age": "12/7",
+    "time": "2026-12-07T02:21:08.000Z",
+    "sum": "這半週幾乎沒有背靠背,只有 GSW、NOP、TOR 一開始連兩天;提醒 NBA Cup 決賽不計分、場次集中的那天要記得調陣容。"
+   },
+   {
+    "handle": "@emilyca95112",
+    "label": "灣區小市民",
+    "post": "/@emilyca95112/post/DgniBMSGF6a",
+    "age": "12/7",
+    "time": "2026-12-06T18:46:57.000Z",
+    "sum": "Week 8 預覽(12/7–12/13):NBA Cup 讓多數球隊只打 2 場,週三、週五沒有計分比賽、週四 13 場塞車,最適合 stream 的是週一和週末;Curry 可能週一復出。"
+   },
+   {
+    "handle": "@emilyca95112",
+    "label": "灣區小市民",
+    "post": "/@emilyca95112/post/DgniBNpGB4D",
+    "age": "12/7",
+    "time": "2026-12-06T18:46:57.000Z",
+    "sum": "續:Haliburton 缺陣時 Braden Smith 有短期助攻價值;Cade 缺陣看 Jenkins,Duren、Reed 都傷讓 Collins 分鐘可能增加;Lillard、Holiday 預估 12/12、12/8 回歸。"
+   },
+   {
+    "handle": "@emilyca95112",
+    "label": "灣區小市民",
+    "post": "/@emilyca95112/post/DgniBMUmICl",
+    "age": "12/7",
+    "time": "2026-12-06T18:46:57.000Z",
+    "sum": "續:鵜鶘 Jalen Green 週一可能出賽,留意 Queen、Bey 分鐘;灰狼主力缺陣時 Shannon、Hyland 有機會;FA 觀察名單 Scoot、Braden Smith、Queen、Jenkins。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "fantasytaiwan",
+    "post": "/@fantasytaiwanbaseball/post/DgnLn3hE2d0",
     "age": "12/6",
-    "time": "2026-12-06T06:32:48.000Z",
-    "sum": "12/6 爆走榜:Tatum 27 分 6 板 6 助 3 鍋、Amen Thompson 大三元、Pritchard 23 分;爆胎榜有 Camara、Cissoko。"
+    "time": "2026-12-06T15:31:15.000Z",
+    "sum": "Ausar Thompson 18 分 13 板 10 助大三元,覺得他今年比雙胞胎哥哥強。"
+   },
+   {
+    "handle": "@fantasy.moose",
+    "label": "范特西慕斯",
+    "post": "/@fantasy.moose/post/DgmebIGmpg1",
+    "age": "12/6",
+    "time": "2026-12-06T08:56:18.000Z",
+    "sum": "W7 下半週賽程:季中賽晉級隊避開週四塞車、輸家全擠在週四;建議有剩額度就在美國週日提早動手,優先補晉級四隊球員,獨行俠只有 1 場可以清倉;Curry、Cade、Mobley 等可能這週回歸。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
@@ -2381,14 +2437,6 @@
     "sum": "12/5 爆發爆胎:Wemby 40 分、Flagg 38 分準大三元、Gafford 32 分 11 板、Fox 無失誤大三元。"
    },
    {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/Dgjh94IE0hx",
-    "age": "12/5",
-    "time": "2026-12-05T05:29:32.000Z",
-    "sum": "12/5 爆走 Gafford、Wemby、Flagg、Embiid;爆胎榜有 Maxey 5-21 只拿 15 分。"
-   },
-   {
     "handle": "@fantasy.moose",
     "label": "范特西慕斯",
     "post": "/@fantasy.moose/post/DgjJxcHiIM4",
@@ -2397,36 +2445,12 @@
     "sum": "坦隊 Part 2:籃網、公鹿、快艇等沒附加賽的球隊,MPJ、Randle、Turner、Lopez 等老將有合理報價就該先換掉,防下半季被關機。"
    },
    {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy",
-    "post": "/@fantasytaiwanbaseball/post/DgiVCySE8pu",
-    "age": "12/5",
-    "time": "2026-12-04T18:17:22.000Z",
-    "sum": "Bam 差點大三元,但罰球 12 罰 5 中拖累分數。"
-   },
-   {
     "handle": "@fantasy_baskets_",
     "label": "范特西籃球 Podcast",
     "post": "/@fantasy_baskets_/post/Dghmst4Gu0W",
     "age": "12/4",
     "time": "2026-12-04T11:32:24.000Z",
     "sum": "12/4 爆胎組點名 Buzelis(4-15)、Nurkic(5 分)、Claxton 等;同日爆發組有 Scoot 26 分 4 三分。"
-   },
-   {
-    "handle": "@fantasy.moose",
-    "label": "范特西慕斯",
-    "post": "/@fantasy.moose/post/DgeVGX0mlN6",
-    "age": "12/3",
-    "time": "2026-12-03T05:00:54.000Z",
-    "sum": "坦隊 Part 1:今年樂透改制、倒數 4 到 10 名狀元機率最高,季後賽只要提早一週開打就能避開多數關機風險。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/Dgd4JUrEcWy",
-    "age": "12/3",
-    "time": "2026-12-03T00:47:53.000Z",
-    "sum": "轉 Shams:Duren 復健期間扭傷腳踝,至少再缺一週。"
    },
    {
     "handle": "@nbafantasybible",
@@ -2443,34 +2467,10 @@
     "age": "12/2",
     "time": "2026-12-02T14:00:15.000Z",
     "sum": "Yahoo 12/2 被丟最多:Hield、Cissoko、Claxton、Scoot Henderson 等。"
-   },
-   {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy",
-    "post": "/@fantasytaiwanbaseball/post/Dgcqp2fk6f0",
-    "age": "12/2",
-    "time": "2026-12-02T13:30:45.000Z",
-    "sum": "Haliburton 回歸能救溜馬,但未必救得了持有者這季的 fantasy。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DgcE5Dxic5-",
-    "age": "12/2",
-    "time": "2026-12-02T08:00:47.000Z",
-    "sum": "Week 7 各隊場次:NOP、TOR 7 場,DAL、SAS 只有 4 場(兩週合併的 Yahoo 賽制)。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DgWuf8OEeYG",
-    "age": "11/30",
-    "time": "2026-11-30T06:08:55.000Z",
-    "sum": "Week 7 預覽:週四到週六適合補人;活塞缺 Cade 等三名先發,Jenkins、Isaiah Joe 分鐘增加。"
    }
   ],
   "search": [],
-  "skipped": "未登入時 Threads 關鍵字搜尋無法依時間排序,本次沒有做關鍵字搜尋。"
+  "skipped": "未登入時 Threads 關鍵字搜尋無法依時間排序,本次沒有做關鍵字搜尋。fantasy_baskets_、nbafantasybible 從上次之後沒有新貼文。"
  },
  "roster": [
   [
@@ -3576,18 +3576,23 @@
  "todo": [
   {
    "lv": "先做",
-   "t": "本週最後一天只做零成本替換",
-   "d": "對 Podcast P 落後 240 分、只剩週日一天(見本週局勢),很難追回。最後一天只換掉 Buzelis 這類低產出的人,不要為了追分丟掉下週有 3 場的球員。"
+   "t": "剩下 5 次加人額度這週全用來追分",
+   "d": "本週預估是我們落後(見本週局勢);對手的人集中在週四、週六(兩天都超過 10 人、會有人坐板凳),週一、週二、週日幾乎只有 1 人。我們能拉開的是這三天,stream 就挑週一、週二或週日有比賽的人,週四本來就快滿。"
+  },
+  {
+   "lv": "先做",
+   "t": "先加自由球員,不要等 waiver",
+   "d": "McConnell 是自由球員,加了立刻生效、趕得上週一;Buzelis 在 waiver 要等 24 小時,會錯過第一場。這週場次少,少打一場等於少一半價值,所以先 FA、再考慮 waiver。"
   },
   {
    "lv": "建議",
-   "t": "下週健康人數只有 11 人,三格輪流 stream",
-   "d": "IR 兩格已被 Kawhi(12/13)、Boozer(12/21)佔滿,Cade(12/13)、Mobley(12/10)OUT 只能佔一般名額。下週把 Scoot、DJJ、Buzelis 三格當 stream 位,優先找下週有 3 場的人(見增補首選的下週名單)。"
+   "t": "增補首選裡的 Melton 先跳過",
+   "d": "Curry 可能週一對鵜鶘復出(Emily),回來後 Melton 和 Podziemski 的分鐘會被壓縮;他的預估是用 Curry 缺陣期間的數字算的,會高估。"
   },
   {
    "lv": "留意",
-   "t": "Kawhi 回歸延到 12/13,原本的 IR 對調先擱置",
-   "d": "ESPN 預計回歸日從 12/7 改成 12/13,Mobley 反而 12/10 先回來;到時直接把 Mobley 排回先發,不必動 IR。"
+   "t": "週四 Cade、Mobley 回來後陣容會塞",
+   "d": "兩人預計 12/10 回歸,剛好是週四大場次日,加上 Harris 12/8 回歸,週四實際能先發的人會超過 10 個。到時被擠到板凳的就是 stream 位;要丟人優先丟 DJJ,Knueppel(12/12 回歸)是長線,不要為了本週丟。"
   }
  ],
  "autoAsof": "2026/12/7 16:33:57",
@@ -3600,7 +3605,7 @@
   "oppScore": 1046
  },
  "handAsof": {
-  "todo": "2026-12-06",
-  "threads": "2026-12-06"
+  "todo": "2026-12-07",
+  "threads": "2026-12-07"
  }
 }
