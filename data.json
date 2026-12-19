@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18 21:28(台北時間)",
+ "asof": "2026-12-19 16:35(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2351,28 +2351,44 @@
   "note": "6 個追蹤帳號,未登入狀態讀取各帳號首頁最新貼文。",
   "accounts": [
    {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhHuSZvkdcr",
+    "age": "12/19",
+    "time": "2026-12-19T06:49:51.000Z",
+    "sum": "12/19 爆走榜:Suggs 45 分居首,Luka 42 分 11 助;你的 Tatum 35 分 11 助也上榜。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhHuS-JEfU4",
+    "age": "12/19",
+    "time": "2026-12-19T06:49:56.000Z",
+    "sum": "爆走榜續篇:自由球員 Collin Murray-Boyles 17 分 7 板 6 助 5 抄 3 阻,Sabonis 22 分 19 板。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhHuT20EZ6O",
+    "age": "12/19",
+    "time": "2026-12-19T06:50:03.000Z",
+    "sum": "12/19 爆胎榜:你的 Brandon Miller 9 投 2 中只拿 7 分;Bones Hyland 11 投 3 中、Bane、Keyonte George 也低迷。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "台灣 fantasy",
+    "post": "/@fantasytaiwanbaseball/post/DhGLaSAEzLA",
+    "age": "12/19",
+    "time": "2026-12-18T16:25:51.000Z",
+    "sum": "認為 Jamal Murray 才是金塊現在的老大;看漲 Murray、Jokić,看跌 Caleb Martin、Braun。"
+   },
+   {
     "handle": "@fantasy.moose",
     "label": "范特西慕斯",
     "post": "/@fantasy.moose/post/DhFZYyimikH",
     "age": "12/18",
     "time": "2026-12-18T09:08:44.000Z",
-    "sum": "分析金塊與快艇交易:Cam Johnson、Braun 時間會被壓縮,有 Cam 可丟;看漲 Strus,想撿人優先他。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhFEOoIJOLR",
-    "age": "12/18",
-    "time": "2026-12-18T06:03:51.000Z",
-    "sum": "12/18 爆走榜:Jamal Murray 33 分 10 助、Maxey 31 分、Okongwu 17 分 8 板 2 抄 3 鍋都上榜;Flagg、Jokić 大三元但各 10 失誤。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhFEPN4JCj3",
-    "age": "12/18",
-    "time": "2026-12-18T06:03:56.000Z",
-    "sum": "12/18 爆胎榜:Cameron Johnson 3-10 只拿 8 分,Jaylen Brown、Scoot Henderson、Oubre 也低迷。"
+    "sum": "分析金塊與快艇交易:Cam Johnson、Braun 時間會被壓縮,有 Cam 可丟;戈登到快艇可能控時間加輪休,想撿人優先 Strus。"
    },
    {
     "handle": "@emilyca95112",
@@ -2407,14 +2423,6 @@
     "sum": "12/17 爆發組:Wemby 8 鍋、Flagg 35 分 13 助、Luka 42 分、Booker 40 分、Oubre 8 記三分零失誤。"
    },
    {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy",
-    "post": "/@fantasytaiwanbaseball/post/DhA8Hj9k4X5",
-    "age": "12/16",
-    "time": "2026-12-16T15:36:01.000Z",
-    "sum": "Wemby 連 6 場 30 分以上、平均 39 分,MVP 呼聲高。"
-   },
-   {
     "handle": "@nbafantasybible",
     "label": "NBA Fantasy Bible",
     "post": "/@nbafantasybible/post/Dg7iLUtEhfO",
@@ -2433,14 +2441,14 @@
    {
     "handle": "@emilyca95112",
     "label": "灣區小市民",
-    "post": "/@emilyca95112/post/Dg676oMGHsz",
+    "post": "/@emilyca95112/post/Dg677EPmDNd",
     "age": "12/14",
-    "time": "2026-12-14T07:38:49.000Z",
-    "sum": "Week 9 預覽:週二四六低量日適合 streaming;Jalen Johnson 腳踝傷,老鷹優先看 Kingston Flemings;LaMelo 可能本週回歸、Bones Hyland 仍是短期人選。"
+    "time": "2026-12-14T07:38:52.000Z",
+    "sum": "Week 9 預覽續篇:Jalen Johnson 腳踝傷,老鷹優先看 Kingston Flemings;Fox 預計缺席數週,馬刺後場可觀察 Champagnie。"
    }
   ],
   "search": [],
-  "skipped": "未登入時 Threads 關鍵字搜尋無法依時間排序,今天沒有做關鍵字搜尋。@nbafantasybible 最新一篇是 12/14。"
+  "skipped": "未登入時 Threads 關鍵字搜尋無法依時間排序,今天沒有做關鍵字搜尋。@fantasy_baskets_ 最新一篇是 12/17、@nbafantasybible 是 12/14。"
  },
  "roster": [
   [
@@ -3533,23 +3541,23 @@
  "todo": [
   {
    "lv": "建議",
-   "t": "用本週剩下的額度先搶下週人選",
-   "d": "本週只加了 1 次、還能加 6 次,而本週剩餘的 streaming 試算沒有值得換的人,額度放著也是浪費。下週首選 Bones Hyland 是自由球員、加了立刻生效:等 Kingston Flemings 週末打完,週日晚上(台灣週一清晨換週前)用本週額度換,不佔下週的 7 次。留意 LaMelo 已獲准全對抗訓練,他回歸後 Bones 的角色可能縮水。"
+   "t": "用本週額度先加 Collin Murray-Boyles,換掉 Brandon Miller",
+   "d": "他是自由球員、加了立刻生效,週日還有 1 場,下週 streaming 試算也是第一名;本週還能加 6 次,不會佔下週額度。等 Miller 週六打完,在美東週日第一場開打前(台灣週一清晨前)換。提醒:他近期 65 分幾乎就是 12/19 那一場(17 分 7 板 6 助 5 抄 3 阻),今年平均只有 24.3,別當成常態。Miller 12/19 只有 9 投 2 中,本季一直低產出。"
   },
   {
    "lv": "留意",
-   "t": "Cameron Johnson 先別申請",
-   "d": "他在增補名單第 4 名,但金塊剛和快艇交易補深度,Moose 判斷 Cam 的上場時間會被壓縮、頂多剩 streaming 價值;加上他在 waiver 要等處理,不划算。"
+   "t": "Kingston Flemings 先別丟",
+   "d": "下週試算都建議換掉他,但那是被整季平均 18.3 拉低的;他近 7 場平均 34.7、上場約 36 分鐘。這波機會和 Jalen Johnson 腳踝受傷有關,ESPN 預計 Johnson 12/26 回歸,等他回來、Flemings 時間縮水再換。"
   },
   {
-   "lv": "建議",
-   "t": "本週領先夠大,週末不必多加人",
-   "d": "目前領先超過百分,剩週五到週日;週六是只有 4 場的低量日,對手能追的空間有限(局勢見本週局勢)。維持現有陣容,額度留給上面那條換下週人選。"
+   "lv": "留意",
+   "t": "領先只有 55 分,對手的人全在週日",
+   "d": "對手週六沒有人出賽、週日有 10 人,Brandon Ingram 也可能 12/20 回歸,所以週六拉開的差距不算穩(見本週局勢)。但不必為了多幾分用 Jock Landale 換掉 Alex Sarr:Landale 只是短期補場次,Sarr 去年平均 34.9,丟了很可能被撿走。週日開打前再看一次比分,決定要不要多加一人。"
   },
   {
    "lv": "留意",
    "t": "Cade 12/27 回歸前想好騰位對象",
-   "d": "IR 已滿(Cade、Kawhi),C 資格也有 5 人超過上限 4。Cade 回歸時要丟一人:Jusuf Nurkic(C 資格、持有率約 36%)丟掉能同時解決 C 上限;Brandon Miller 本季低產出但 12/17 打出 23 分 13 板,可以再看一週。"
+   "d": "IR 已滿(Cade、Kawhi),C 資格也有 5 人、超過上限 4。Cade 回歸時丟 Jusuf Nurkic(有 C 資格、持有率約 36%)可以同時解決兩件事。Cameron Boozer 預計 12/21 先回來,他本來就佔一般名額,不用另外騰位。"
   }
  ],
  "autoAsof": "2026/12/19 16:34:07",
@@ -3562,7 +3570,7 @@
   "oppScore": 648
  },
  "handAsof": {
-  "todo": "2026-12-18",
-  "threads": "2026-12-18"
+  "todo": "2026-12-19",
+  "threads": "2026-12-19"
  }
 }
