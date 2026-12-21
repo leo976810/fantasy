@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20 16:36(台北時間)",
+ "asof": "2026-12-21 16:34(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2377,55 +2377,87 @@
   ]
  ],
  "threads": {
-  "note": "6 個追蹤帳號,未登入狀態讀取各帳號首頁最新貼文。",
+  "note": "未登入只能看到每個帳號最新幾篇,依發文時間排序。",
   "accounts": [
    {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhKNTCSpMiz",
-    "age": "12/20",
-    "time": "2026-12-20T05:59:18.000Z",
-    "sum": "12/20 爆走榜:Flagg 48 分居首;你的 Jamal Murray 29 分 10 助 3 抄、Walker Kessler 12 分 13 板 3 阻都上榜。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhKNTnCpEOP",
-    "age": "12/20",
-    "time": "2026-12-20T05:59:23.000Z",
-    "sum": "12/20 爆胎榜:Giddey 11 投 1 中只拿 2 分,Schröder、Hield、Dort 也低迷;Grayson Allen 命中率差但有 6 抄截。"
-   },
-   {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy",
-    "post": "/@fantasytaiwanbaseball/post/DhIs6K-E8Nf",
-    "age": "12/19",
-    "time": "2026-12-19T15:57:03.000Z",
-    "sum": "只有一句短評,沒有球員情報。"
+    "handle": "@emilyca95112",
+    "label": "灣區小市民",
+    "post": "/@emilyca95112/post/DhMv8rMGIuw",
+    "age": "12/21",
+    "time": "2026-12-21T05:40:34.000Z",
+    "sum": "Week 10 聖誕週賽程:週三全部 30 隊出賽、週四 0 場,週二與週五是低賽事日;勇士、雷霆都打週二週五,建議觀察 Bassey、Gui Santos、McCain、Stirtz。Embiid 一週後再評估,可看 Adem Bona。"
    },
    {
     "handle": "@emilyca95112",
     "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DhID8-lmDFd",
-    "age": "12/19",
-    "time": "2026-12-19T09:59:10.000Z",
-    "sum": "轉述 Shams:聯盟討論拉斯維加斯、西雅圖擴編選秀辦法,最快 2029-30 球季加入,仍是提案,和本季無關。"
+    "post": "/@emilyca95112/post/DhMv9EtGJOT",
+    "age": "12/21",
+    "time": "2026-12-21T05:40:37.000Z",
+    "sum": "續篇:Ajay Mitchell 本季報銷、Caruso 腳踝扭傷;魔術 Bitadze 報銷加上 Wagner、Banchero 仍傷,推 Vucevic;Draymond、Melton 缺陣時 Bassey 是本週好的禁區人選。"
+   },
+   {
+    "handle": "@emilyca95112",
+    "label": "灣區小市民",
+    "post": "/@emilyca95112/post/DhMv9a_GO4g",
+    "age": "12/21",
+    "time": "2026-12-21T05:40:40.000Z",
+    "sum": "續篇:PJ Washington 缺陣看 Risacher,Kyrie 也缺就看 Walter Clayton Jr.;Duren 後腿肌緊繃、Jabari Smith Jr. 腳踝扭傷、Darryn Peterson 預計缺 1–2 週。"
    },
    {
     "handle": "@w.g_balls",
     "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhHuSZvkdcr",
-    "age": "12/19",
-    "time": "2026-12-19T06:49:51.000Z",
-    "sum": "12/19 爆走榜:Suggs 45 分居首,Luka 42 分 11 助;你的 Tatum 35 分 11 助也上榜。"
+    "post": "/@w.g_balls/post/DhMsHECJCbX",
+    "age": "12/21",
+    "time": "2026-12-21T05:07:02.000Z",
+    "sum": "12/21 爆胎:Keyonte George 8 投 19 中、Jalen Green 5-17;雙十但命中率差的還有 John Collins。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhMsHgvJE2o",
+    "age": "12/21",
+    "time": "2026-12-21T05:07:05.000Z",
+    "sum": "12/21 爆走:Tatum 35 分 9 板、Okongwu 28 分 10 板 5 助、Lendeborg 26 分,三位都是你的球員;Giannis 6 阻攻、Booker 35 分。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhMejWOpNv9",
+    "age": "12/21",
+    "time": "2026-12-21T03:08:33.000Z",
+    "sum": "Week 9(他們的週次)各隊場數:14 隊打 4 場(含 ATL、CHA、GSW、PHI),SAC、UTA、WAS 只打 2 場。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhMej27JMRl",
+    "age": "12/21",
+    "time": "2026-12-21T03:08:38.000Z",
+    "sum": "本週背靠背(台灣時間):週三四 DET、TOR;週日一 BKN、CHA、IND、MEM、NOP、ORL、PHX。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy",
+    "label": "台灣 fantasy 漲跌幅榜",
+    "post": "/@fantasytaiwanbaseball/post/DhLLON2EycF",
+    "age": "12/20",
+    "time": "2026-12-20T15:00:24.000Z",
+    "sum": "Cooper Flagg 19 歲最後一天砍下 48 分。"
+   },
+   {
+    "handle": "@fantasy_baskets_",
+    "label": "范特西籃球 Podcast",
+    "post": "/@fantasy_baskets_/post/DhLHGTAGlCE",
+    "age": "12/20",
+    "time": "2026-12-20T14:24:22.000Z",
+    "sum": "短貼文調侃選到很多雷霆球員的玩家(雷霆傷兵多)。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "台灣 fantasy 漲跌幅榜",
     "post": "/@fantasytaiwanbaseball/post/DhGLaSAEzLA",
     "age": "12/19",
     "time": "2026-12-18T16:25:51.000Z",
-    "sum": "認為 Jamal Murray 才是金塊現在的老大;看漲 Murray、Jokić,看跌 Caleb Martin、Braun。"
+    "sum": "Murray 33 分 10 助、Jokic 10 失誤;看漲 Murray、Jokic,看跌 Caleb Martin、Christian Braun。"
    },
    {
     "handle": "@fantasy.moose",
@@ -2433,15 +2465,7 @@
     "post": "/@fantasy.moose/post/DhFZYyimikH",
     "age": "12/18",
     "time": "2026-12-18T09:08:44.000Z",
-    "sum": "分析金塊與快艇交易:Cam Johnson、Braun 時間會被壓縮,有 Cam 可丟;戈登到快艇可能控時間加輪休,想撿人優先 Strus。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DhEhSXbkVR6",
-    "age": "12/18",
-    "time": "2026-12-18T00:58:32.000Z",
-    "sum": "Lillard 親自澄清小腿沒有再次血栓,已做驗血、超音波與 CT 檢查。"
+    "sum": "金塊×快艇交易分析:Murray、Jokic 不受影響,Cam Johnson、Braun 時間被壓縮;短期看漲 Strus,想撿人優先他。"
    },
    {
     "handle": "@fantasy_baskets_",
@@ -2449,35 +2473,19 @@
     "post": "/@fantasy_baskets_/post/DhCvUTJEgKK",
     "age": "12/17",
     "time": "2026-12-17T08:22:39.000Z",
-    "sum": "12/17 爆胎組:Mikal Bridges、Markkanen、da Silva、Kyrie、Acuff、Suggs 命中率崩盤。"
-   },
-   {
-    "handle": "@fantasy_baskets_",
-    "label": "范特西籃球 Podcast",
-    "post": "/@fantasy_baskets_/post/DhCubDBkjFq",
-    "age": "12/17",
-    "time": "2026-12-17T08:14:50.000Z",
-    "sum": "12/17 爆發組:Luka 42 分、Booker 40 分;Wembanyama 8 阻攻,Flagg 35 分 13 助,Queta 攻守數據全面。"
+    "sum": "12/17 爆胎組:Mikal Bridges、Markkanen、Kyrie、Acuff Jr.、Jalen Suggs 命中率或失誤拖累。"
    },
    {
     "handle": "@nbafantasybible",
-    "label": "Yahoo 加入/交易榜",
-    "post": "/@nbafantasybible/post/Dg7iLUtEhfO",
-    "age": "12/14",
-    "time": "2026-12-14T13:13:11.000Z",
-    "sum": "同一週的每日場次:週二、四、六場次少,適合 streaming;週日有 10 場。"
-   },
-   {
-    "handle": "@nbafantasybible",
-    "label": "Yahoo 加入/交易榜",
+    "label": "Yahoo 熱門榜",
     "post": "/@nbafantasybible/post/Dg7iRLXHyHL",
     "age": "12/14",
     "time": "2026-12-14T13:13:59.000Z",
-    "sum": "12/14 到 12/20 背靠背整理:週五、週六是黃蜂、公牛、湖人、魔術,週六、週日只有老鷹。"
+    "sum": "上週(12/14–20)背靠背清單;這週還沒有新貼文。"
    }
   ],
   "search": [],
-  "skipped": "未登入時 Threads 關鍵字搜尋無法依時間排序,今天沒有做關鍵字搜尋。@fantasy.moose 近期只看得到 12/18 一篇,其餘是 10 月的舊文;@fantasy_baskets_ 最新一篇是 12/17,@nbafantasybible 最新是 12/14。"
+  "skipped": "關鍵字搜尋未登入無法依時間排序,沒有做。@nbafantasybible 最新一篇是 12/14,本週尚未更新。"
  },
  "roster": [
   [
@@ -3624,23 +3632,23 @@
  "todo": [
   {
    "lv": "建議",
-   "t": "加 Collin Murray-Boyles,改丟 Kingston Flemings",
-   "d": "和昨天的建議不同。自動試算週日換 Brandon Miller 最多,是因為 Miller 週日沒比賽;但你領先 212 分,週日多一場沒那麼重要,該看下週。Flemings 最近三場回到 25 到 27 分,Jalen Johnson 和 CJ McCollum 都預計 12/26 回歸,他的機會很可能變少;Miller 近 7 場平均差不多(25.7),下週卻有 4 場,Flemings 只有 3 場,去年也打得比較好。Murray-Boyles 是自由球員,週日開打前加,用的是本週額度。"
+   "t": "增補首選差距小,先拿自由球員 Grayson Allen",
+   "d": "Powell、Grimes 都在 waiver,要等 24 小時,而且 Powell 本週只剩 3 場;Allen 本週剩 4 場、預估增加分數跟前兩名只差不到 1 分,又是自由球員,加了立刻生效。Grimes 是對手 K-Town 剛丟出來的。"
   },
   {
    "lv": "留意",
-   "t": "別把 Murray-Boyles 的 65 分當常態",
-   "d": "他近 5 場平均 36,但扣掉 12/18 那場 65 分,前四場是 21 到 39 分。那場 Scottie Barnes 缺陣,而 Barnes 預計 12/22 回歸;Barnes 有上場時他平均 22.4。回歸後看兩三場,上場時間掉了就換人,不用硬留。"
+   "t": "Nurkic、Sarr 本週只打 2 場",
+   "d": "UTA、WAS 本週都只有 2 場。要多加人時,可以考慮丟 Nurkic 而不只看 Flemings(老鷹 4 場):Nurkic 本週出賽少,丟掉後 C 資格也從 5 人降回上限 4 人。"
   },
   {
    "lv": "留意",
-   "t": "本週不用為了週日硬補人",
-   "d": "週六對手沒有人出賽,你把差距拉到 212 分。對手週日人數比你多,Brandon Ingram 也可能回來,但要追上並不容易(見本週局勢)。週日的加人以下週用得到為準,不要只為一場球丟掉有價值的人。"
+   "t": "對手 K-Town 傷兵集中在前半週",
+   "d": "Banchero、Queta 預計 12/23 回歸,Jalen Johnson 12/26、Barnes 12/28,Herro 今天回歸,另外剛撿了 Josh Hart。前半週對手火力偏弱,後半週會補回來,差距變化見本週局勢。"
   },
   {
    "lv": "留意",
-   "t": "下週對 K-Town Ja Wick,同為 11 勝 5 敗",
-   "d": "對手目前第 3 名,Scottie Barnes 預計 12/22、Jalen Johnson 預計 12/26 回歸,週末會比週初強,前幾天先拉開比較好。Cade 預計 12/27 才回來,下週先當作沒有他;回來時要騰一個名額,丟 Jusuf Nurkic 能順便解決 C 資格 5 人超過上限的問題,但他產量比 Miller 穩,到時再比一次。"
+   "t": "聖誕週賽程很不平均",
+   "d": "週二只有少數場、週四平安夜 0 場、週三 30 隊全部出賽。週三前確認先發格都排滿;週二可以優先用有比賽的隊(GSW、OKC、DET、WAS、TOR、DAL)補出賽數。"
   }
  ],
  "autoAsof": "2026/12/21 16:33:33",
@@ -3653,7 +3661,7 @@
   "oppScore": 1192
  },
  "handAsof": {
-  "todo": "2026-12-20",
-  "threads": "2026-12-20"
+  "todo": "2026-12-21",
+  "threads": "2026-12-21"
  }
 }
