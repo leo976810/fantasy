@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21 16:34(台北時間)",
+ "asof": "2026-12-22 16:35(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2380,12 +2380,44 @@
   "note": "未登入只能看到每個帳號最新幾篇,依發文時間排序。",
   "accounts": [
    {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhPb0G1pMXc",
+    "age": "12/22",
+    "time": "2026-12-22T06:42:21.000Z",
+    "sum": "12/22 爆走:LaMelo Ball、Doncic 各 39 分,Booker 40 分但出手 29 次;你的 Mobley 22 分 12 板也上榜。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhPb0jApN7z",
+    "age": "12/22",
+    "time": "2026-12-22T06:42:25.000Z",
+    "sum": "續篇:你的 Kessler 17 分 20 板;Giddey 大三元、Jokic 12 助攻,對手 K-Town 的 Ware 12 分 10 板。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhPb06iJIEf",
+    "age": "12/22",
+    "time": "2026-12-22T06:42:28.000Z",
+    "sum": "12/22 爆胎:你的 Brandon Miller 只有 7 分還有 5 失誤;對手 K-Town 的 Josh Hart 投 11 中 2、Cam Spencer 7 失誤。"
+   },
+   {
+    "handle": "@fantasy.moose",
+    "label": "范特西慕斯",
+    "post": "/@fantasy.moose/post/DhNPtdVmDkv",
+    "age": "12/21",
+    "time": "2026-12-21T10:18:06.000Z",
+    "sum": "聖誕週策略:週二換勇士、雷霆球員,週六再換週末背靠背的球隊,其餘額度留著防傷兵。推薦 Stirtz、Larsson;認為 Flemings、Mikel Brown Jr. 等新秀上場時間漸增,不該丟。"
+   },
+   {
     "handle": "@emilyca95112",
     "label": "灣區小市民",
     "post": "/@emilyca95112/post/DhMv8rMGIuw",
     "age": "12/21",
     "time": "2026-12-21T05:40:34.000Z",
-    "sum": "Week 10 聖誕週賽程:週三全部 30 隊出賽、週四 0 場,週二與週五是低賽事日;勇士、雷霆都打週二週五,建議觀察 Bassey、Gui Santos、McCain、Stirtz。Embiid 一週後再評估,可看 Adem Bona。"
+    "sum": "Week 10 賽程:週三 30 隊全出賽、週四 0 場;勇士、雷霆週二和週五都有比賽,觀察 Bassey、Gui Santos、McCain、Stirtz。Embiid 約一週後再評估,可看 Adem Bona。"
    },
    {
     "handle": "@emilyca95112",
@@ -2393,7 +2425,7 @@
     "post": "/@emilyca95112/post/DhMv9EtGJOT",
     "age": "12/21",
     "time": "2026-12-21T05:40:37.000Z",
-    "sum": "續篇:Ajay Mitchell 本季報銷、Caruso 腳踝扭傷;魔術 Bitadze 報銷加上 Wagner、Banchero 仍傷,推 Vucevic;Draymond、Melton 缺陣時 Bassey 是本週好的禁區人選。"
+    "sum": "續篇:Ajay Mitchell、Bitadze 本季報銷,雷霆後場看 McCain、Stirtz,魔術禁區看 Vucevic;Draymond 若續缺,Bassey 是本週不錯的禁區人選。"
    },
    {
     "handle": "@emilyca95112",
@@ -2401,39 +2433,7 @@
     "post": "/@emilyca95112/post/DhMv9a_GO4g",
     "age": "12/21",
     "time": "2026-12-21T05:40:40.000Z",
-    "sum": "續篇:PJ Washington 缺陣看 Risacher,Kyrie 也缺就看 Walter Clayton Jr.;Duren 後腿肌緊繃、Jabari Smith Jr. 腳踝扭傷、Darryn Peterson 預計缺 1–2 週。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhMsHECJCbX",
-    "age": "12/21",
-    "time": "2026-12-21T05:07:02.000Z",
-    "sum": "12/21 爆胎:Keyonte George 8 投 19 中、Jalen Green 5-17;雙十但命中率差的還有 John Collins。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhMsHgvJE2o",
-    "age": "12/21",
-    "time": "2026-12-21T05:07:05.000Z",
-    "sum": "12/21 爆走:Tatum 35 分 9 板、Okongwu 28 分 10 板 5 助、Lendeborg 26 分,三位都是你的球員;Giannis 6 阻攻、Booker 35 分。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhMejWOpNv9",
-    "age": "12/21",
-    "time": "2026-12-21T03:08:33.000Z",
-    "sum": "Week 9(他們的週次)各隊場數:14 隊打 4 場(含 ATL、CHA、GSW、PHI),SAC、UTA、WAS 只打 2 場。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhMej27JMRl",
-    "age": "12/21",
-    "time": "2026-12-21T03:08:38.000Z",
-    "sum": "本週背靠背(台灣時間):週三四 DET、TOR;週日一 BKN、CHA、IND、MEM、NOP、ORL、PHX。"
+    "sum": "續篇:PJ Washington 續缺看 Risacher,Kyrie 也缺就看 Walter Clayton Jr.;Jabari Smith Jr. 腳踝扭傷退場,Duren 後腿肌緊繃,Darryn Peterson 預計缺 1–2 週。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
@@ -2449,7 +2449,7 @@
     "post": "/@fantasy_baskets_/post/DhLHGTAGlCE",
     "age": "12/20",
     "time": "2026-12-20T14:24:22.000Z",
-    "sum": "短貼文調侃選到很多雷霆球員的玩家(雷霆傷兵多)。"
+    "sum": "短貼文調侃選到很多雷霆球員的玩家。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
@@ -2457,15 +2457,7 @@
     "post": "/@fantasytaiwanbaseball/post/DhGLaSAEzLA",
     "age": "12/19",
     "time": "2026-12-18T16:25:51.000Z",
-    "sum": "Murray 33 分 10 助、Jokic 10 失誤;看漲 Murray、Jokic,看跌 Caleb Martin、Christian Braun。"
-   },
-   {
-    "handle": "@fantasy.moose",
-    "label": "范特西慕斯",
-    "post": "/@fantasy.moose/post/DhFZYyimikH",
-    "age": "12/18",
-    "time": "2026-12-18T09:08:44.000Z",
-    "sum": "金塊×快艇交易分析:Murray、Jokic 不受影響,Cam Johnson、Braun 時間被壓縮;短期看漲 Strus,想撿人優先他。"
+    "sum": "認為金塊現在的老大是你的 Murray(33 分 10 助);看漲 Murray、Jokic,看跌 Caleb Martin、Christian Braun。"
    },
    {
     "handle": "@fantasy_baskets_",
@@ -2473,7 +2465,7 @@
     "post": "/@fantasy_baskets_/post/DhCvUTJEgKK",
     "age": "12/17",
     "time": "2026-12-17T08:22:39.000Z",
-    "sum": "12/17 爆胎組:Mikal Bridges、Markkanen、Kyrie、Acuff Jr.、Jalen Suggs 命中率或失誤拖累。"
+    "sum": "12/17 爆胎組:Mikal Bridges、Markkanen、Kyrie、Acuff Jr.、Suggs 等人命中率低落。"
    },
    {
     "handle": "@nbafantasybible",
@@ -2481,7 +2473,7 @@
     "post": "/@nbafantasybible/post/Dg7iRLXHyHL",
     "age": "12/14",
     "time": "2026-12-14T13:13:59.000Z",
-    "sum": "上週(12/14–20)背靠背清單;這週還沒有新貼文。"
+    "sum": "上週(12/14–20)背靠背清單,已過期;本週還沒有新貼文。"
    }
   ],
   "search": [],
@@ -3619,23 +3611,23 @@
  "todo": [
   {
    "lv": "建議",
-   "t": "增補首選差距小,先拿自由球員 Grayson Allen",
-   "d": "Powell、Grimes 都在 waiver,要等 24 小時,而且 Powell 本週只剩 3 場;Allen 本週剩 4 場、預估增加分數跟前兩名只差不到 1 分,又是自由球員,加了立刻生效。Grimes 是對手 K-Town 剛丟出來的。"
+   "t": "Tari Eason 在 waiver,值得現在就申請",
+   "d": "原住民山莊 12/21 丟出來的。他是下週增補試算的第一名(下週 4 場),近 7 場平均 39,明顯高於本週名單上的自由球員。火箭本週比賽少,所以不會出現在本週首選,但拿來長期用比單週補場次划算。Waiver 要等處理,太晚申請可能被別隊先拿走。"
+  },
+  {
+   "lv": "建議",
+   "t": "本週補場次:Huerter 不輸首選 Aldama",
+   "d": "兩人預估增加分數只差 0.4,都是自由球員。Huerter 本週剩 4 場(Aldama 3 場),近況也不是靠隊友缺陣撐起來的;Aldama 的數字有一部分來自 Kyrie 缺陣。兩人週二(美國時間)都有比賽,剛好補你人最少的一天。"
   },
   {
    "lv": "留意",
-   "t": "Nurkic、Sarr 本週只打 2 場",
-   "d": "UTA、WAS 本週都只有 2 場。要多加人時,可以考慮丟 Nurkic 而不只看 Flemings(老鷹 4 場):Nurkic 本週出賽少,丟掉後 C 資格也從 5 人降回上限 4 人。"
+   "t": "丟 Flemings 前先想一下",
+   "d": "試算幾乎都建議換掉 Flemings,但他近期上場時間升到約 35 分鐘(之前約 25),近 7 場平均 27,比本季平均 19.1 高很多。Brandon Miller 近 7 場 23.8、本季 20.5,近況反而較差,不過他持有率 85%,丟了多半拿不回來。只為了補一兩場的話,不急著丟 Flemings。"
   },
   {
    "lv": "留意",
-   "t": "對手 K-Town 傷兵集中在前半週",
-   "d": "Banchero、Queta 預計 12/23 回歸,Jalen Johnson 12/26、Barnes 12/28,Herro 今天回歸,另外剛撿了 Josh Hart。前半週對手火力偏弱,後半週會補回來,差距變化見本週局勢。"
-  },
-  {
-   "lv": "留意",
-   "t": "聖誕週賽程很不平均",
-   "d": "週二只有少數場、週四平安夜 0 場、週三 30 隊全部出賽。週三前確認先發格都排滿;週二可以優先用有比賽的隊(GSW、OKC、DET、WAS、TOR、DAL)補出賽數。"
+   "t": "替 Cade 回歸留一個位置",
+   "d": "ESPN 預計 Cade 12/27 回歸,從 IR 移回來時要空出一個名額。這週撿的補場次球員可以當那個名額,到時直接丟掉。Mikel Brown Jr. 預計 12/23 回歸,但兩格 IR 已被 Cade 和 Kawhi 占滿,在那之前他會占一格板凳。"
   }
  ],
  "autoAsof": "2026/12/22 16:33:40",
@@ -3648,7 +3640,7 @@
   "oppScore": 1192
  },
  "handAsof": {
-  "todo": "2026-12-21",
-  "threads": "2026-12-21"
+  "todo": "2026-12-22",
+  "threads": "2026-12-22"
  }
 }
