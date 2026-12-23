@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>季後賽週曆・換人模擬 | AESPA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<script>try { const t = localStorage.getItem('aespaTheme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<style>
+:root {
+  --bg: #eef1f5; --surface: #ffffff; --surface-2: #e6eaf0; --fg: #141d29; --muted: #5b6676; --line: #d3d9e2;
+  --accent: #2457f5; --accent-soft: #dfe7ff; --good: #14804a; --good-soft: #d9f2e4; --warn: #9a6200; --warn-soft: #fbecc9; --bad: #b3261e; --bad-soft: #fadbd8;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151e; --surface: #17202c; --surface-2: #202b3a; --fg: #e8edf4; --muted: #96a2b4; --line: #2b3748;
+    --accent: #7c9bff; --accent-soft: #1f2d5c; --good: #4cc98a; --good-soft: #14352a; --warn: #e5b34d; --warn-soft: #3a2d10; --bad: #ff8a80; --bad-soft: #3e1d1b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f151e; --surface: #17202c; --surface-2: #202b3a; --fg: #e8edf4; --muted: #96a2b4; --line: #2b3748;
+  --accent: #7c9bff; --accent-soft: #1f2d5c; --good: #4cc98a; --good-soft: #14352a; --warn: #e5b34d; --warn-soft: #3a2d10; --bad: #ff8a80; --bad-soft: #3e1d1b;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.5; -webkit-text-size-adjust: 100%; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 12px 10px 40px; }
+header { padding: 4px 4px 10px; }
+header a.back { color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 600; }
+h1 { font-size: 24px; margin: 6px 0 2px; line-height: 1.25; }
+h2 { font-size: 17px; margin: 0 0 8px; }
+.sub { color: var(--muted); font-size: 13px; }
+.srcline { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
+button { font: inherit; }
+.btn { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 8px; padding: 5px 10px; font-size: 13px; cursor: pointer; }
+.btn.pri { background: var(--accent); border-color: var(--accent); color: var(--surface); font-weight: 700; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; margin: 10px 0; }
+.lbl { font-size: 13px; color: var(--muted); margin: 8px 0 4px; font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line); background: var(--surface-2); color: var(--fg); border-radius: 99px; padding: 3px 9px 3px 4px; font-size: 13px; cursor: pointer; }
+.chip img { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; background: var(--surface); }
+.chip.out { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
+.chip.in { background: var(--good); border-color: var(--good); color: var(--surface); }
+.chip .x { font-weight: 700; margin-left: 2px; }
+.chip small { color: inherit; opacity: .75; }
+.srch { display: flex; gap: 6px; }
+.srch input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg); }
+.srch select { font: inherit; font-size: 14px; max-width: 42%; padding: 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg); }
+.res { margin-top: 6px; max-height: 340px; overflow: auto; border-radius: 8px; }
+.row { display: grid; grid-template-columns: 30px 1fr auto; gap: 8px; align-items: center; padding: 6px 4px; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+.row:last-child { border-bottom: 0; }
+.row img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; background: var(--surface-2); }
+.row .nm { font-weight: 700; }
+.row .meta { color: var(--muted); font-size: 12px; }
+.row .add { border: 0; background: var(--good-soft); color: var(--good); font-weight: 700; border-radius: 8px; padding: 6px 10px; cursor: pointer; white-space: nowrap; }
+.row .add[disabled] { background: var(--surface-2); color: var(--muted); cursor: default; }
+.tag { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 4px; padding: 0 4px; margin-left: 3px; vertical-align: 1px; }
+.tag.inj { background: var(--bad-soft); color: var(--bad); }
+.tag.wa { background: var(--warn-soft); color: var(--warn); }
+.opts { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 10px; font-size: 13.5px; }
+.opts label { display: inline-flex; gap: 5px; align-items: center; }
+.headline { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.headline .up, .up { color: var(--good); } .headline .down, .down { color: var(--bad); }
+table.ev { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.ev th, table.ev td { padding: 6px 4px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+table.ev th:first-child, table.ev td:first-child { text-align: left; }
+table.ev th { color: var(--muted); font-weight: 600; font-size: 12px; }
+table.ev tr.tot td { font-weight: 700; border-bottom: 0; }
+table.ev .d { font-size: 12px; margin-left: 3px; }
+.warn { background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 6px 10px; font-size: 13px; margin-top: 8px; }
+.pl { margin-top: 10px; }
+.pl table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.pl td, .pl th { padding: 4px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.pl td:first-child, .pl th:first-child { text-align: left; white-space: normal; }
+.pl th { color: var(--muted); font-weight: 600; font-size: 12px; }
+.pl tr.in td:first-child { color: var(--good); font-weight: 700; }
+.pl tr.out td:first-child { color: var(--bad); text-decoration: line-through; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; background: var(--surface); color: var(--muted); padding: 5px 12px; font-size: 13px; cursor: pointer; }
+.seg button.on { background: var(--accent); color: var(--surface); font-weight: 700; }
+.calhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+.dow { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; color: var(--muted); font-size: 13px; margin: 8px 0 2px; }
+.rnd { margin-top: 14px; }
+.rnd h3 { font-size: 16px; margin: 0 0 6px; }
+.rnd h3 small { color: var(--muted); font-weight: 500; font-size: 13px; }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+.cell { background: var(--surface-2); border-radius: 4px; padding: 4px 3px 6px; min-height: 64px; border-top: 3px solid transparent; }
+.cell.over { background: var(--bad-soft); border-top-color: var(--bad); }
+.cell .ch { display: flex; justify-content: space-between; align-items: baseline; gap: 2px; margin-bottom: 3px; }
+.cell .dt { font-family: var(--font-display); font-weight: 700; font-size: 17px; line-height: 1; }
+.cell .ct { font-size: 11px; color: var(--muted); white-space: nowrap; }
+.cell.over .ct { color: var(--bad); font-weight: 700; }
+.cell .none { color: var(--muted); font-size: 11px; text-align: center; margin-top: 10px; }
+.p { display: flex; align-items: center; gap: 3px; font-size: 11.5px; line-height: 1.2; padding: 1.5px 2px; border-radius: 3px; white-space: nowrap; overflow: hidden; }
+.p img { width: 15px; height: 15px; border-radius: 50%; object-fit: cover; flex: none; background: var(--surface); }
+.p span { overflow: hidden; text-overflow: ellipsis; }
+.p.in { background: var(--good); color: var(--surface); font-weight: 700; }
+.p.bn { opacity: .42; }
+.p .i { color: var(--bad); font-weight: 700; font-size: 10px; flex: none; }
+.p.in .i { color: var(--surface); }
+.note { color: var(--muted); font-size: 12.5px; margin-top: 12px; line-height: 1.6; }
+.note b.r { color: var(--bad); } .note b.g { color: var(--good); }
+@media (min-width: 700px) {
+  .p { font-size: 13px; } .p img { width: 18px; height: 18px; }
+  .cell { padding: 6px 5px 8px; } .cell .dt { font-size: 20px; } .cell .ct { font-size: 12.5px; }
+  .grid { gap: 4px; }
+}
+@media (max-width: 380px) { .p img { display: none; } .p { font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="./">← 回日報</a>
+    <h1>季後賽週曆・換人模擬</h1>
+    <div class="srcline"><span class="sub" id="asof">讀取中…</span><button class="btn" id="refresh" type="button">⚡ 重新抓 ESPN</button></div>
+  </header>
+
+  <section class="panel">
+    <h2>換人</h2>
+    <div class="lbl">送出(點你的球員)</div>
+    <div class="chips" id="outs"></div>
+    <div class="lbl">換進(搜尋自由球員或其他隊的人)</div>
+    <div class="srch">
+      <input id="q" type="search" placeholder="球員名字或 NBA 隊,例如 Sengun、HOU" autocomplete="off" enterkeyhint="search">
+      <select id="src" aria-label="來源"></select>
+    </div>
+    <div class="res" id="res"></div>
+    <div class="chips" id="ins" style="margin-top:8px"></div>
+    <div class="opts">
+      <label><input type="checkbox" id="skipout"> 不算目前受傷(OUT)的人</label>
+      <button class="btn" id="reset" type="button">清除換人</button>
+    </div>
+  </section>
+
+  <section class="panel" id="eval"></section>
+
+  <section class="panel">
+    <div class="calhead"><h2 style="margin:0" id="caltitle">誰哪天打</h2><div class="seg" id="viewseg"></div></div>
+    <div class="sub" id="calsub"></div>
+    <div id="cal"></div>
+    <div class="note" id="note"></div>
+  </section>
+</div>
+
+<script type="module">
+import { fetchPlayoffData, simulate, value, spDate, ME } from './playoffs.mjs';
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const KEY = 'aespaPlayoffSim';
+const POS = { 0: 'PG', 1: 'SG', 2: 'SF', 3: 'PF', 4: 'C' };
+const SUFFIX = /^(jr\.?|sr\.?|ii|iii|iv)$/i;
+const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const head = id => 'https://a.espncdn.com/combiner/i?img=/i/headshots/nba/players/full/' + id + '.png&w=96&h=70&scale=crop';
+const imgTag = p => '<img loading="lazy" alt="" src="' + head(p.id) + '" onerror="this.style.visibility=\'hidden\'">';
+const f1 = v => v == null ? '–' : (Math.round(v * 10) / 10).toFixed(1);
+const sgn = v => (v > 0 ? '+' : '') + Math.round(v);
+
+let D = null, srcLabel = '';
+let st = { outs: [], ins: [], skipOut: false, view: 'after' };
+try { st = Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+
+const byId = () => { const m = new Map(); D.players.forEach(p => m.set(p.id, p)); return m; };
+const mine = () => D.players.filter(p => p.ft === D.me);
+const posText = p => { const a = p.el.filter(s => s <= 4).map(s => POS[s]); return a.join('/') || '–'; };
+const owner = p => p.ft ? (D.teams[p.ft] ? D.teams[p.ft].name : '其他隊') : (p.wa ? '自由球員(waivers)' : '自由球員');
+const games = p => (D.games[p.t] || []).length;
+const roundGames = (p, r) => (D.games[p.t] || []).filter(sp => sp >= r.from && sp <= r.to).length;
+const injTag = p => p.inj === 'OUT' ? '傷' : p.inj === 'DAY_TO_DAY' ? 'DTD' : p.inj === 'SUSPENSION' ? '禁賽' : '';
+
+function shortNames(list) {
+  const last = p => { const a = p.n.split(' '); let i = a.length - 1; if (i > 0 && SUFFIX.test(a[i])) i--; return a[i]; };
+  const cnt = {}; list.forEach(p => { const l = last(p); cnt[l] = (cnt[l] || 0) + 1; });
+  const m = new Map(); list.forEach(p => { const l = last(p); m.set(p.id, cnt[l] > 1 ? p.n[0] + '.' + l : l); });
+  return m;
+}
+
+function rosters() {
+  const M = byId();
+  const base = mine();
+  const outs = new Set(st.outs.filter(id => base.some(p => p.id === id)));
+  const ins = st.ins.map(id => M.get(id)).filter(p => p && p.ft !== D.me);
+  const after = base.filter(p => !outs.has(p.id)).concat(ins);
+  return { base, after, outs, ins, changed: outs.size > 0 || ins.length > 0 };
+}
+
+function renderPick() {
+  const { base, outs, ins } = rosters();
+  const sorted = base.slice().sort((a, b) => value(b) - value(a));
+  $('outs').innerHTML = sorted.map(p => '<button type="button" class="chip' + (outs.has(p.id) ? ' out' : '') + '" data-out="' + p.id + '">' + imgTag(p) + esc(p.n) +
+    (p.sl === 'IR' ? '<span class="tag inj">IR</span>' : injTag(p) ? '<span class="tag inj">' + injTag(p) + '</span>' : '') + '</button>').join('');
+  $('ins').innerHTML = ins.length ? ins.map(p => '<button type="button" class="chip in" data-rm="' + p.id + '">' + imgTag(p) + esc(p.n) + ' <small>' + esc(owner(p)) + '</small><span class="x">✕</span></button>').join('') : '';
+  $('skipout').checked = !!st.skipOut;
+}
+
+function renderSearch() {
+  const q = fold($('q').value.trim()), src = $('src').value;
+  if (!q && src === '') { $('res').innerHTML = '<div class="sub" style="padding:6px 4px">輸入名字或選來源,會列出球員(依兩季平均排序)。</div>'; return; }
+  const insSet = new Set(st.ins);
+  const qa = q.toUpperCase();
+  let list = D.players.filter(p => p.ft !== D.me && p.el.length);
+  if (src !== '') list = list.filter(p => String(p.ft) === src);
+  if (q) list = list.filter(p => fold(p.n).includes(q) || (D.pro[p.t] || '') === qa);
+  list.sort((a, b) => value(b) - value(a));
+  const shown = list.slice(0, 40);
+  $('res').innerHTML = shown.length ? shown.map(p => {
+    const inj = injTag(p);
+    return '<div class="row">' + imgTag(p) + '<div><div class="nm">' + esc(p.n) + (inj ? '<span class="tag inj">' + inj + '</span>' : '') + (p.wa ? '<span class="tag wa">WA</span>' : '') + '</div>' +
+      '<div class="meta">' + esc(D.pro[p.t] || '') + ' · ' + posText(p) + ' · ' + esc(owner(p)) + '</div>' +
+      '<div class="meta">本季 ' + f1(p.s27) + ' / 上季 ' + f1(p.s26) + ' · 季後賽 ' + games(p) + ' 場' + (p.own != null ? ' · ' + p.own + '% 持有' : '') + '</div></div>' +
+      '<button type="button" class="add" data-add="' + p.id + '"' + (insSet.has(p.id) ? ' disabled>已加' : '>換進') + '</button></div>';
+  }).join('') + (list.length > shown.length ? '<div class="sub" style="padding:6px 4px">還有 ' + (list.length - shown.length) + ' 人,打更多字縮小範圍。</div>' : '')
+    : '<div class="sub" style="padding:6px 4px">找不到符合的球員。' + (D.faOk ? '' : '(自由球員名單這次沒抓到,用的是內建快照。)') + '</div>';
+}
+
+function renderEval(simB, simA, R) {
+  const opt = { skipOut: st.skipOut };
+  const tot = s => s.reduce((a, x) => ({ games: a.games + x.games, used: a.used + x.used, pts: a.pts + x.pts }), { games: 0, used: 0, pts: 0 });
+  const tb = tot(simB), ta = tot(simA);
+  const cell = (b, a, isPts) => {
+    if (!R.changed) return isPts ? Math.round(b) : b;
+    const d = a - b; const cls = d > 0.5 ? 'up' : d < -0.5 ? 'down' : '';
+    return (isPts ? Math.round(a) : a) + (Math.abs(d) >= 0.5 ? '<span class="d ' + cls + '">' + sgn(d) + '</span>' : '');
+  };
+  let h = '';
+  if (R.changed) {
+    const d = ta.pts - tb.pts;
+    h += '<div class="headline">換人後季後賽預估 <span class="' + (d >= 0 ? 'up' : 'down') + '">' + sgn(d) + ' 分</span>,可用場次 ' + sgn(ta.used - tb.used) + '</div>';
+  } else {
+    h += '<div class="headline">目前陣容的季後賽預估:' + Math.round(tb.pts) + ' 分,可用 ' + tb.used + ' 場</div>';
+  }
+  h += '<table class="ev"><thead><tr><th>輪次</th><th>總場次</th><th>可用場次</th><th>預估分</th></tr></thead><tbody>';
+  simB.forEach((x, i) => { const y = simA[i]; h += '<tr><td>' + esc(x.r.label) + '</td><td>' + cell(x.games, y.games) + '</td><td>' + cell(x.used, y.used) + '</td><td>' + cell(x.pts, y.pts, true) + '</td></tr>'; });
+  h += '<tr class="tot"><td>合計</td><td>' + cell(tb.games, ta.games) + '</td><td>' + cell(tb.used, ta.used) + '</td><td>' + cell(tb.pts, ta.pts, true) + '</td></tr></tbody></table>';
+
+  if (R.changed) {
+    const rows = [...R.outs].map(id => R.base.find(p => p.id === id)).filter(Boolean).map(p => ['out', p]).concat(R.ins.map(p => ['in', p]));
+    h += '<div class="pl"><table><thead><tr><th>球員</th>' + D.rounds.map(r => '<th>' + esc(r.label.replace('決賽 第 ', '決').replace(' 週', '')) + '</th>').join('') + '<th>每場</th></tr></thead><tbody>' +
+      rows.map(([k, p]) => '<tr class="' + k + '"><td>' + (k === 'in' ? '＋' : '−') + esc(p.n) + (injTag(p) ? '<span class="tag inj">' + injTag(p) + '</span>' : '') + '</td>' +
+        D.rounds.map(r => '<td>' + roundGames(p, r) + '</td>').join('') + '<td>' + f1(value(p)) + '</td></tr>').join('') + '</tbody></table></div>';
+    const warns = [];
+    const cap = 15;
+    if (R.after.length > cap) warns.push('換人後全隊 ' + R.after.length + ' 人,超過 15 人(13 + IR 2 格),要再送出或放掉 ' + (R.after.length - cap) + ' 人。');
+    const cN = R.after.filter(p => p.el.includes(4)).length;
+    if (cN > 4) warns.push('有 C 資格的人變成 ' + cN + ' 位,聯盟規定整隊最多 4 位。');
+    const fromTeams = new Set(R.ins.filter(p => p.ft).map(p => p.ft));
+    if (fromTeams.size > 1) warns.push('換進的人來自 ' + fromTeams.size + ' 個不同隊伍,實際要分開談。');
+    const injIn = R.ins.filter(p => p.inj === 'OUT');
+    if (injIn.length) warns.push(injIn.map(p => p.n).join('、') + ' 目前受傷(OUT),季後賽前能不能回來要另外確認。');
+    if (R.ins.some(p => p.wa)) warns.push('標 WA 的人在 waivers 上,要等 24 小時才拿得到。');
+    h += warns.map(w => '<div class="warn">' + esc(w) + '</div>').join('');
+  }
+  $('eval').innerHTML = h;
+}
+
+function renderCal(sim, R) {
+  const insSet = new Set(R.ins.map(p => p.id));
+  const all = R.base.concat(R.ins);
+  const sn = shortNames(all);
+  const order = new Map(R.base.concat(R.ins).slice().sort((a, b) => value(b) - value(a)).map((p, i) => [p.id, i]));
+  const showAfter = R.changed && st.view === 'after';
+  $('viewseg').innerHTML = R.changed ? '<button type="button" data-view="after" class="' + (showAfter ? 'on' : '') + '">換人後</button><button type="button" data-view="before" class="' + (showAfter ? '' : 'on') + '">目前</button>' : '';
+  $('caltitle').textContent = showAfter ? '換人後・誰哪天打' : '誰哪天打';
+  const roster = showAfter ? R.after : R.base;
+  const ir = roster.filter(p => p.sl === 'IR').length;
+  $('calsub').textContent = (showAfter && R.outs.size ? '送出 ' + [...R.outs].map(id => sn.get(id)).join('+') + ',' : '') + '全隊 ' + roster.length + ' 人' + (ir ? '(含 IR ' + ir + ' 人)' : '') + '・日期是美東時間(台灣要加一天)';
+  let h = '<div class="dow">' + '一二三四五六日'.split('').map(c => '<div>' + c + '</div>').join('') + '</div>';
+  sim.forEach(x => {
+    h += '<div class="rnd"><h3>' + esc(x.r.label) + ' <small>' + spDate(x.r.from) + '–' + spDate(x.r.to) + '・全隊共 ' + x.games + ' 場・可用 ' + x.used + ' 場</small></h3><div class="grid">';
+    x.days.forEach(d => {
+      const play = d.play.slice().sort((a, b) => order.get(a.id) - order.get(b.id));
+      const over = play.length > 10;
+      h += '<div class="cell' + (over ? ' over' : '') + '"><div class="ch"><span class="dt">' + spDate(d.sp) + '</span><span class="ct">' + (play.length ? play.length + ' 人' : '') + '</span></div>';
+      if (!play.length) h += '<div class="none">沒比賽</div>';
+      play.forEach(p => {
+        const cls = (insSet.has(p.id) ? ' in' : '') + (d.start.has(p.id) ? '' : ' bn');
+        const t = p.sl === 'IR' ? 'IR' : injTag(p);
+        h += '<div class="p' + cls + '" title="' + esc(p.n) + '">' + imgTag(p) + '<span>' + esc(sn.get(p.id)) + '</span>' + (t ? '<b class="i">' + t + '</b>' : '') + '</div>';
+      });
+      h += '</div>';
+    });
+    h += '</div></div>';
+  });
+  $('cal').innerHTML = h;
+  $('note').innerHTML = (R.changed ? '<b class="g">綠底</b>是換進來的人。' : '') + '<b class="r">紅色</b>:超過 10 人有比賽,先發只有 10 格,會有人坐板凳。淡色的人是那天排不進先發(依位置自動排出分數最高的 10 人)。傷兵和 IR 也照賽程列出' + (st.skipOut ? ',但「不算受傷的人」打勾時不排進先發' : '') + '。<br>' +
+    '預估分 = 每場兩季平均(本季和上季的聯盟計分平均,只有一季就用那一季)× 排得進先發的場次,是粗估,不含之後的傷病和輪休。季後賽賽程和分組以 ESPN 目前資料為準,假設你有打進季後賽。這頁只讀 ESPN,不會做任何異動。';
+}
+
+function render() {
+  if (!D) return;
+  const R = rosters();
+  const opt = { skipOut: st.skipOut };
+  const simB = simulate(D, R.base, opt), simA = R.changed ? simulate(D, R.after, opt) : simB;
+  renderPick();
+  renderEval(simB, simA, R);
+  renderCal(R.changed && st.view === 'after' ? simA : simB, R);
+}
+
+function fillSrc() {
+  const cur = $('src').value;
+  const opts = ['<option value="">全部</option>', '<option value="0">自由球員</option>'].concat(Object.keys(D.teams).filter(id => +id !== D.me).map(id => '<option value="' + id + '">' + esc(D.teams[id].name) + '</option>'));
+  $('src').innerHTML = opts.join('');
+  $('src').value = cur;
+}
+
+function setData(nd, label) {
+  D = nd; srcLabel = label;
+  const t = new Date(D.asof);
+  $('asof').textContent = label + '・' + t.toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
+  fillSrc(); render(); renderSearch();
+}
+
+async function live() {
+  $('refresh').disabled = true; $('refresh').textContent = '抓取中…';
+  try {
+    const get = async (u, headers) => {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 15000);
+      try { const r = await fetch(u, { cache: 'no-store', headers: headers || {}, signal: ctl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); }
+      finally { clearTimeout(tm); }
+    };
+    const nd = await fetchPlayoffData(get, { faLimit: 300 });
+    // 瀏覽器抓不到自由球員名單時,沿用快照裡的
+    if (!nd.faOk && D) {
+      const seen = new Set(nd.players.map(p => p.id));
+      D.players.filter(p => p.ft === 0 && !seen.has(p.id)).forEach(p => nd.players.push(p));
+    }
+    if (!nd.me || !nd.players.length) throw new Error('no data');
+    setData(nd, 'ESPN 即時資料');
+  } catch (e) {
+    if (D) $('asof').textContent = srcLabel + '(這次連不上 ESPN,用的是內建資料)・' + new Date(D.asof).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
+    else $('asof').textContent = '讀不到資料,請稍後再試。';
+  } finally { $('refresh').disabled = false; $('refresh').textContent = '⚡ 重新抓 ESPN'; }
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-out],[data-add],[data-rm],[data-view]'); if (!b) return;
+  if (b.dataset.out) { const id = +b.dataset.out; st.outs = st.outs.includes(id) ? st.outs.filter(x => x !== id) : st.outs.concat(id); st.view = 'after'; }
+  if (b.dataset.add) { const id = +b.dataset.add; if (!st.ins.includes(id)) st.ins = st.ins.concat(id); st.view = 'after'; }
+  if (b.dataset.rm) { const id = +b.dataset.rm; st.ins = st.ins.filter(x => x !== id); }
+  if (b.dataset.view) st.view = b.dataset.view;
+  save(); render(); renderSearch();
+});
+$('q').addEventListener('input', renderSearch);
+$('src').addEventListener('change', renderSearch);
+$('skipout').addEventListener('change', e => { st.skipOut = e.target.checked; save(); render(); });
+$('reset').addEventListener('click', () => { st.outs = []; st.ins = []; save(); render(); renderSearch(); });
+$('refresh').addEventListener('click', live);
+
+(async () => {
+  try { const r = await fetch('./playoffs-data.json', { cache: 'no-store' }); if (r.ok) setData(await r.json(), '內建資料'); } catch (e) {}
+  live();
+})();
+</script>
+</body>
+</html>
