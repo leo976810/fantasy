@@ -116,12 +116,14 @@ export function value(p) {
 
 // 先發 10 格:PG SG SF PF C G F UTIL×3
 const LINEUP = [0, 1, 2, 3, 4, 5, 6, 11, 11, 11];
+export const SLOT_LABEL = ['PG', 'SG', 'SF', 'PF', 'C', 'G', 'F', 'UT', 'UT', 'UT'];
 const fits = (p, slot) => slot === 11 || p.el.includes(slot);
 
 // 當天有比賽的人裡,依位置排出分數最高的先發組合(精確解,10 格最多 1024 種狀態)
+// 回傳 start(先發的人)、slot(球員 id → 排在第幾格,對應 SLOT_LABEL)、pts
 export function bestLineup(list) {
   const n = list.length, S = 1 << LINEUP.length, NEG = -1e9;
-  if (!n) return { start: new Set(), pts: 0 };
+  if (!n) return { start: new Set(), slot: new Map(), pts: 0 };
   let dp = new Float64Array(S).fill(NEG); dp[0] = 0;
   const chs = [];
   for (let i = 0; i < n; i++) {
@@ -138,9 +140,16 @@ export function bestLineup(list) {
     chs.push(ch); dp = nd;
   }
   let m = 0; for (let k = 1; k < S; k++) if (dp[k] > dp[m]) m = k;
-  const start = new Set(); let pts = 0;
-  for (let i = n - 1; i >= 0; i--) { const j = chs[i][m]; if (j >= 0) { start.add(list[i].id); pts += value(list[i]); m ^= (1 << j); } }
-  return { start, pts };
+  const start = new Set(), slot = new Map(); let pts = 0;
+  for (let i = n - 1; i >= 0; i--) { const j = chs[i][m]; if (j >= 0) { start.add(list[i].id); slot.set(list[i].id, j); pts += value(list[i]); m ^= (1 << j); } }
+  // 排在 UTIL 的人,如果他能打的位置格還空著,就移過去(分數不變,只是看起來比較直覺)
+  const usedJ = new Set(slot.values());
+  list.forEach(p => {
+    const j = slot.get(p.id); if (j == null || LINEUP[j] !== 11) return;
+    const k = LINEUP.findIndex((s, i) => i < 7 && !usedJ.has(i) && fits(p, s));
+    if (k >= 0) { usedJ.delete(j); usedJ.add(k); slot.set(p.id, k); }
+  });
+  return { start, slot, pts };
 }
 
 // 一個陣容在季後賽每天、每輪的情況
@@ -154,9 +163,26 @@ export function simulate(D, roster, opt = {}) {
       const usable = play.filter(p => !(opt.skipOut && p.inj === 'OUT'));
       const L = bestLineup(usable);
       games += play.length; used += L.start.size; pts += L.pts;
-      days.push({ sp, play, start: L.start, pts: L.pts });
+      days.push({ sp, play, start: L.start, slot: L.slot, pts: L.pts });
     }
     return { r, days, games, used, pts };
   });
   return out;
+}
+
+// 聯盟每一隊的季後賽情況(換人時,換進的人從原隊移除;只從一隊換進時,送出的人算到那一隊)
+export function leagueSim(D, opt = {}, swap) {
+  const outs = swap ? swap.outs : new Set(), ins = swap ? swap.ins : [];
+  const inIds = new Set(ins.map(p => p.id));
+  const from = new Set(ins.filter(p => p.ft && p.ft !== D.me).map(p => p.ft));
+  const outPl = D.players.filter(p => outs.has(p.id));
+  const res = {};
+  Object.keys(D.teams).forEach(k => {
+    const id = +k;
+    let roster = D.players.filter(p => p.ft === id && !inIds.has(p.id) && !(id === D.me && outs.has(p.id)));
+    if (id === D.me) roster = roster.concat(ins);
+    else if (from.size === 1 && from.has(id)) roster = roster.concat(outPl);
+    res[id] = simulate(D, roster, opt).map(x => ({ games: x.games, used: x.used, pts: x.pts }));
+  });
+  return res;
 }

@@ -104,6 +104,16 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
 .p.hurt img { box-shadow: 0 0 0 1.5px var(--bad); }
 .p.dtd span { color: var(--warn); font-weight: 700; }
 .p.in.hurt span, .p.in.dtd span { color: var(--surface); text-decoration: underline wavy; }
+.p .sl { flex: none; width: 15px; font-size: 8.5px; font-weight: 700; color: var(--muted); letter-spacing: -0.3px; }
+.p.in .sl { color: var(--surface); }
+.p.bn .sl { font-weight: 500; }
+table.lg { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.lg th, table.lg td { padding: 5px 4px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+table.lg th:first-child, table.lg td:first-child { text-align: left; max-width: 120px; overflow: hidden; text-overflow: ellipsis; }
+table.lg th { color: var(--muted); font-weight: 600; font-size: 12px; }
+table.lg td.mx { font-weight: 800; color: var(--accent); }
+table.lg tr.me td { background: var(--accent-soft); font-weight: 700; }
+table.lg .d { font-size: 11px; margin-left: 2px; }
 .note { color: var(--muted); font-size: 12.5px; margin-top: 12px; line-height: 1.6; }
 .note b.r { color: var(--bad); } .note b.g { color: var(--good); }
 @media (min-width: 700px) {
@@ -119,9 +129,9 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
   .cell { padding: 3px 2px 5px; }
   .cell .dt { font-size: 15px; } .cell .ct { font-size: 10px; }
   .p { font-size: 11px; gap: 2px; padding: 1px; letter-spacing: -0.2px; }
-  .p img { width: 13px; height: 13px; }
+  .p img { display: none; }
 }
-@media (max-width: 440px) { .p img { display: none; } .p { font-size: 10.5px; padding: 1px 2px; } .cell .dt { font-size: 14px; } }
+@media (max-width: 440px) { .p { font-size: 10.5px; padding: 1px 1px; } .p .sl { width: 13px; font-size: 8px; } .cell .dt { font-size: 14px; } table.lg { font-size: 12px; } table.lg th:first-child, table.lg td:first-child { max-width: 92px; } }
 </style>
 </head>
 <body>
@@ -151,6 +161,8 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
 
   <section class="panel" id="eval"></section>
 
+  <section class="panel" id="league"></section>
+
   <section class="panel calp">
     <div class="calhead"><h2 style="margin:0" id="caltitle">誰哪天打</h2><div class="seg" id="viewseg"></div></div>
     <div class="sub" id="calsub"></div>
@@ -160,7 +172,7 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
 </div>
 
 <script type="module">
-import { fetchPlayoffData, simulate, value, spDate, ME } from './playoffs.mjs';
+import { fetchPlayoffData, simulate, leagueSim, value, spDate, SLOT_LABEL, ME } from './playoffs.mjs';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -231,7 +243,7 @@ function renderSearch() {
     : '<div class="sub" style="padding:6px 4px">找不到符合的球員。' + (D.faOk ? '' : '(自由球員名單這次沒抓到,用的是內建快照。)') + '</div>';
 }
 
-function renderEval(simB, simA, R) {
+function renderEval(simB, simA, R, LG) {
   const opt = { skipOut: st.skipOut };
   const tot = s => s.reduce((a, x) => ({ games: a.games + x.games, used: a.used + x.used, pts: a.pts + x.pts }), { games: 0, used: 0, pts: 0 });
   const tb = tot(simB), ta = tot(simA);
@@ -247,9 +259,14 @@ function renderEval(simB, simA, R) {
   } else {
     h += '<div class="headline">目前陣容的季後賽預估:' + Math.round(tb.pts) + ' 分,可用 ' + tb.used + ' 場</div>';
   }
-  h += '<table class="ev"><thead><tr><th>輪次</th><th>總場次</th><th>可用場次</th><th>預估分</th></tr></thead><tbody>';
-  simB.forEach((x, i) => { const y = simA[i]; h += '<tr><td>' + esc(x.r.label) + '</td><td>' + cell(x.games, y.games) + '</td><td>' + cell(x.used, y.used) + '</td><td>' + cell(x.pts, y.pts, true) + '</td></tr>'; });
-  h += '<tr class="tot"><td>合計</td><td>' + cell(tb.games, ta.games) + '</td><td>' + cell(tb.used, ta.used) + '</td><td>' + cell(tb.pts, ta.pts, true) + '</td></tr></tbody></table>';
+  // 聯盟基準:每一輪可用場次最多的隊(不含自己)
+  const others = Object.keys(LG).filter(k => +k !== D.me);
+  const bench = i => { let best = null; others.forEach(k => { const v = i < 0 ? LG[k].reduce((a, x) => a + x.used, 0) : LG[k][i].used; if (!best || v > best.v) best = { v, k }; }); return best; };
+  const bcell = (i, mineUsed) => { const b = bench(i); if (!b) return '–'; const d = mineUsed - b.v; return b.v + '<span class="d ' + (d >= 0 ? 'up' : 'down') + '">' + (d >= 0 ? '你多' + d : '差' + (-d)) + '</span>'; };
+  h += '<table class="ev"><thead><tr><th>輪次</th><th>總場次</th><th>可用場次</th><th>預估分</th><th>聯盟最多</th></tr></thead><tbody>';
+  simB.forEach((x, i) => { const y = simA[i]; h += '<tr><td>' + esc(x.r.label) + '</td><td>' + cell(x.games, y.games) + '</td><td>' + cell(x.used, y.used) + '</td><td>' + cell(x.pts, y.pts, true) + '</td><td>' + bcell(i, y.used) + '</td></tr>'; });
+  h += '<tr class="tot"><td>合計</td><td>' + cell(tb.games, ta.games) + '</td><td>' + cell(tb.used, ta.used) + '</td><td>' + cell(tb.pts, ta.pts, true) + '</td><td>' + bcell(-1, ta.used) + '</td></tr></tbody></table>';
+  h += '<div class="sub" style="margin-top:4px">「聯盟最多」是其他 9 隊裡那一輪可用場次最多的數字,和你' + (R.changed ? '換人後' : '') + '的可用場次比。</div>';
 
   if (R.changed) {
     const rows = [...R.outs].map(id => R.base.find(p => p.id === id)).filter(Boolean).map(p => ['out', p]).concat(R.ins.map(p => ['in', p]));
@@ -271,6 +288,27 @@ function renderEval(simB, simA, R) {
   $('eval').innerHTML = h;
 }
 
+function renderLeague(LG, LB, R) {
+  const ks = Object.keys(LG);
+  const tot = k => LG[k].reduce((a, x) => a + x.used, 0);
+  const totB = k => LB[k].reduce((a, x) => a + x.used, 0);
+  ks.sort((a, b) => tot(b) - tot(a));
+  const mx = D.rounds.map((r, i) => Math.max(...ks.map(k => LG[k][i].used)));
+  const mxT = Math.max(...ks.map(tot));
+  const dd = (a, b) => R.changed && a !== b ? '<span class="d ' + (a > b ? 'up' : 'down') + '">' + sgn(a - b) + '</span>' : '';
+  let h = '<h2>聯盟各隊季後賽可用場次</h2><table class="lg"><thead><tr><th>隊伍</th>' +
+    D.rounds.map(r => '<th>' + esc(r.label.replace('決賽 第 ', '決').replace(' 週', '')) + '</th>').join('') + '<th>合計</th></tr></thead><tbody>';
+  ks.forEach(k => {
+    const me = +k === D.me;
+    h += '<tr' + (me ? ' class="me"' : '') + '><td title="' + esc(D.teams[k].name) + '">' + esc(D.teams[k].name) + (me && R.changed ? '(換人後)' : '') + '</td>' +
+      LG[k].map((x, i) => '<td' + (x.used === mx[i] ? ' class="mx"' : '') + '>' + x.used + dd(x.used, LB[k][i].used) + '</td>').join('') +
+      '<td' + (tot(k) === mxT ? ' class="mx"' : '') + '>' + tot(k) + dd(tot(k), totB(k)) + '</td></tr>';
+  });
+  h += '</tbody></table><div class="sub" style="margin-top:6px">每隊都用同樣方式算:每天依位置排出 10 格先發,超過的人不算。<b style="color:var(--accent)">藍色粗體</b>是那一輪最多的隊,就是基準。' +
+    (R.changed ? '換人時,換進的人會從原本的隊伍拿掉,只從一隊換進時,送出的人算到那一隊。' : '') + (st.skipOut ? '目前受傷(OUT)的人各隊都不算。' : '各隊的傷兵和 IR 也照賽程算進去。') + '</div>';
+  $('league').innerHTML = h;
+}
+
 function renderCal(sim, R) {
   const insSet = new Set(R.ins.map(p => p.id));
   const all = R.base.concat(R.ins);
@@ -286,22 +324,29 @@ function renderCal(sim, R) {
   sim.forEach(x => {
     h += '<div class="rnd"><h3>' + esc(x.r.label) + ' <small>' + spDate(x.r.from) + '–' + spDate(x.r.to) + '・全隊共 ' + x.games + ' 場・可用 ' + x.used + ' 場</small></h3><div class="grid">';
     x.days.forEach(d => {
-      const play = d.play.slice().sort((a, b) => order.get(a.id) - order.get(b.id));
+      const sk = p => d.slot.has(p.id) ? d.slot.get(p.id) : 100 + order.get(p.id);
+      const play = d.play.slice().sort((a, b) => sk(a) - sk(b));
       const over = play.length > 10;
       h += '<div class="cell' + (over ? ' over' : '') + '"><div class="ch"><span class="dt">' + spDate(d.sp) + '</span><span class="ct">' + (play.length ? play.length + ' 人' : '') + '</span></div>';
       if (!play.length) h += '<div class="none">沒比賽</div>';
       play.forEach(p => {
         const cls = (insSet.has(p.id) ? ' in' : '') + (d.start.has(p.id) ? '' : ' bn');
         const hurt = p.sl === 'IR' || p.inj === 'OUT' || p.inj === 'SUSPENSION' ? ' hurt' : p.inj === 'DAY_TO_DAY' ? ' dtd' : '';
-        h += '<div class="p' + cls + hurt + '" title="' + esc(p.n) + (hurt ? '(' + (p.sl === 'IR' ? 'IR' : injTag(p)) + ')' : '') + '">' + imgTag(p) + '<span>' + esc(sn.get(p.id)) + '</span></div>';
+        h += '<div class="p' + cls + hurt + '" title="' + esc(p.n) + (hurt ? '(' + (p.sl === 'IR' ? 'IR' : injTag(p)) + ')' : '') + '"><b class="sl">' + (d.slot.has(p.id) ? SLOT_LABEL[d.slot.get(p.id)] : 'BN') + '</b>' + imgTag(p) + '<span>' + esc(sn.get(p.id)) + '</span></div>';
       });
       h += '</div>';
     });
     h += '</div></div>';
   });
   $('cal').innerHTML = h;
-  $('note').innerHTML = (R.changed ? '<b class="g">綠底</b>是換進來的人。' : '') + '<b class="r">紅色</b>:超過 10 人有比賽,先發只有 10 格,會有人坐板凳。淡色的人是那天排不進先發(依位置自動排出分數最高的 10 人)。傷兵和 IR 也照賽程列出:<b class="r">紅字</b>是目前受傷或在 IR,<span style="color:var(--warn);font-weight:700">橘字</span>是 DTD' + (st.skipOut ? ',但「不算受傷的人」打勾時不排進先發' : '') + '。<br>' +
+  $('note').innerHTML = (R.changed ? '<b class="g">綠底</b>是換進來的人。' : '') + '<b class="r">紅色</b>:超過 10 人有比賽,先發只有 10 格,會有人坐板凳。每天的名單照位置排好先發:PG、SG、SF、PF、C、G、F、UT(UTIL)×3,分數高的優先;淡色標 BN 的人那天排不進先發。傷兵和 IR 也照賽程列出:<b class="r">紅字</b>是目前受傷或在 IR,<span style="color:var(--warn);font-weight:700">橘字</span>是 DTD' + (st.skipOut ? ',但「不算受傷的人」打勾時不排進先發' : '') + '。<br>' +
     '預估分 = 每場兩季平均(本季和上季的聯盟計分平均,只有一季就用那一季)× 排得進先發的場次,是粗估,不含之後的傷病和輪休。季後賽賽程和分組以 ESPN 目前資料為準,假設你有打進季後賽。這頁只讀 ESPN,不會做任何異動。';
+}
+
+let lbCache = null;
+function leagueBase(opt) {
+  if (!lbCache || lbCache.D !== D || lbCache.skip !== !!opt.skipOut) lbCache = { D, skip: !!opt.skipOut, v: leagueSim(D, opt) };
+  return lbCache.v;
 }
 
 function render() {
@@ -309,8 +354,10 @@ function render() {
   const R = rosters();
   const opt = { skipOut: st.skipOut };
   const simB = simulate(D, R.base, opt), simA = R.changed ? simulate(D, R.after, opt) : simB;
+  const LB = leagueBase(opt), LG = R.changed ? leagueSim(D, opt, { outs: R.outs, ins: R.ins }) : LB;
   renderPick();
-  renderEval(simB, simA, R);
+  renderEval(simB, simA, R, LG);
+  renderLeague(LG, LB, R);
   renderCal(R.changed && st.view === 'after' ? simA : simB, R);
 }
 
