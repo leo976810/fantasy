@@ -100,8 +100,10 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
 .p span { overflow: hidden; text-overflow: ellipsis; }
 .p.in { background: var(--good); color: var(--surface); font-weight: 700; }
 .p.bn { opacity: .42; }
-.p .i { color: var(--bad); font-weight: 700; font-size: 10px; flex: none; }
-.p.in .i { color: var(--surface); }
+.p.hurt span { color: var(--bad); font-weight: 700; }
+.p.hurt img { box-shadow: 0 0 0 1.5px var(--bad); }
+.p.dtd span { color: var(--warn); font-weight: 700; }
+.p.in.hurt span, .p.in.dtd span { color: var(--surface); text-decoration: underline wavy; }
 .note { color: var(--muted); font-size: 12.5px; margin-top: 12px; line-height: 1.6; }
 .note b.r { color: var(--bad); } .note b.g { color: var(--good); }
 @media (min-width: 700px) {
@@ -109,7 +111,17 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
   .cell { padding: 6px 5px 8px; } .cell .dt { font-size: 20px; } .cell .ct { font-size: 12.5px; }
   .grid { gap: 4px; }
 }
-@media (max-width: 380px) { .p img { display: none; } .p { font-size: 11px; } }
+@media (max-width: 560px) {
+  .wrap { padding: 8px 6px 30px; }
+  .panel.calp { padding: 10px 4px; }
+  .panel.calp h2, .panel.calp .sub, .panel.calp .rnd h3, .panel.calp .note { padding: 0 4px; }
+  .grid { gap: 2px; }
+  .cell { padding: 3px 2px 5px; }
+  .cell .dt { font-size: 15px; } .cell .ct { font-size: 10px; }
+  .p { font-size: 11px; gap: 2px; padding: 1px; letter-spacing: -0.2px; }
+  .p img { width: 13px; height: 13px; }
+}
+@media (max-width: 380px) { .p img { display: none; } }
 </style>
 </head>
 <body>
@@ -126,7 +138,7 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
     <div class="chips" id="outs"></div>
     <div class="lbl">換進(搜尋自由球員或其他隊的人)</div>
     <div class="srch">
-      <input id="q" type="search" placeholder="球員名字或 NBA 隊,例如 Sengun、HOU" autocomplete="off" enterkeyhint="search">
+      <input id="q" type="search" placeholder="名字或 NBA 隊(如 HOU)" autocomplete="off" enterkeyhint="search">
       <select id="src" aria-label="來源"></select>
     </div>
     <div class="res" id="res"></div>
@@ -139,7 +151,7 @@ table.ev .d { font-size: 12px; margin-left: 3px; }
 
   <section class="panel" id="eval"></section>
 
-  <section class="panel">
+  <section class="panel calp">
     <div class="calhead"><h2 style="margin:0" id="caltitle">誰哪天打</h2><div class="seg" id="viewseg"></div></div>
     <div class="sub" id="calsub"></div>
     <div id="cal"></div>
@@ -280,15 +292,15 @@ function renderCal(sim, R) {
       if (!play.length) h += '<div class="none">沒比賽</div>';
       play.forEach(p => {
         const cls = (insSet.has(p.id) ? ' in' : '') + (d.start.has(p.id) ? '' : ' bn');
-        const t = p.sl === 'IR' ? 'IR' : injTag(p);
-        h += '<div class="p' + cls + '" title="' + esc(p.n) + '">' + imgTag(p) + '<span>' + esc(sn.get(p.id)) + '</span>' + (t ? '<b class="i">' + t + '</b>' : '') + '</div>';
+        const hurt = p.sl === 'IR' || p.inj === 'OUT' || p.inj === 'SUSPENSION' ? ' hurt' : p.inj === 'DAY_TO_DAY' ? ' dtd' : '';
+        h += '<div class="p' + cls + hurt + '" title="' + esc(p.n) + (hurt ? '(' + (p.sl === 'IR' ? 'IR' : injTag(p)) + ')' : '') + '">' + imgTag(p) + '<span>' + esc(sn.get(p.id)) + '</span></div>';
       });
       h += '</div>';
     });
     h += '</div></div>';
   });
   $('cal').innerHTML = h;
-  $('note').innerHTML = (R.changed ? '<b class="g">綠底</b>是換進來的人。' : '') + '<b class="r">紅色</b>:超過 10 人有比賽,先發只有 10 格,會有人坐板凳。淡色的人是那天排不進先發(依位置自動排出分數最高的 10 人)。傷兵和 IR 也照賽程列出' + (st.skipOut ? ',但「不算受傷的人」打勾時不排進先發' : '') + '。<br>' +
+  $('note').innerHTML = (R.changed ? '<b class="g">綠底</b>是換進來的人。' : '') + '<b class="r">紅色</b>:超過 10 人有比賽,先發只有 10 格,會有人坐板凳。淡色的人是那天排不進先發(依位置自動排出分數最高的 10 人)。傷兵和 IR 也照賽程列出:<b class="r">紅字</b>是目前受傷或在 IR,<span style="color:var(--warn);font-weight:700">橘字</span>是 DTD' + (st.skipOut ? ',但「不算受傷的人」打勾時不排進先發' : '') + '。<br>' +
     '預估分 = 每場兩季平均(本季和上季的聯盟計分平均,只有一季就用那一季)× 排得進先發的場次,是粗估,不含之後的傷病和輪休。季後賽賽程和分組以 ESPN 目前資料為準,假設你有打進季後賽。這頁只讀 ESPN,不會做任何異動。';
 }
 
