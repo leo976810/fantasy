@@ -50,7 +50,15 @@ export async function fetchPlayoffData(get, opts = {}) {
   const today = meta.scoringPeriodId;
   const ros = await get(L + '?view=mRoster&scoringPeriodId=' + today);
 
-  const rounds = DEFAULT_ROUNDS;
+  // 季後賽最後一天 = ESPN 的 finalScoringPeriod;各輪長度用 playoffMatchupPeriodLengthByRound(週)往回推
+  let rounds = DEFAULT_ROUNDS;
+  try {
+    const end = meta.status.finalScoringPeriod, by = meta.settings.scheduleSettings.playoffMatchupPeriodLengthByRound;
+    if (end && by && by['1'] === 1 && by['2'] === 1 && by['3'] === 2) {
+      const f = end - 27;
+      rounds = DEFAULT_ROUNDS.map((r, i) => Object.assign({}, r, { from: f + 7 * i, to: f + 7 * i + 6 }));
+    }
+  } catch (e) {}
   const lo = rounds[0].from, hi = rounds[rounds.length - 1].to;
   const pro = {}, games = {};
   cal.settings.proTeams.forEach(p => {
@@ -91,7 +99,7 @@ export async function fetchPlayoffData(get, opts = {}) {
   if (fa) players.push(...fa);
 
   return {
-    asof: new Date().toISOString(), today, me, teams, pro, rounds, games, players,
+    asof: new Date().toISOString(), today, finalSp: meta.status && meta.status.finalScoringPeriod, me, teams, pro, rounds, games, players,
     faOk: !!fa,
     sched: (() => { const ss = (meta.settings && meta.settings.scheduleSettings) || {}; const o = {};
       Object.keys(ss).forEach(k => { if (k !== 'matchupPeriods') o[k] = ss[k]; });
