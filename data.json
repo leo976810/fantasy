@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22 16:35(台北時間)",
+ "asof": "2026-12-23 16:35(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2393,26 +2393,42 @@
    {
     "handle": "@w.g_balls",
     "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhR-V15k39A",
+    "age": "12/23",
+    "time": "2026-12-23T06:22:32.000Z",
+    "sum": "12/23 爆走:Quickley 40 分、SGA 31 分、Flagg 29 分 8 板 7 助。對手 K-Town 的 Mara、Jenkins、Ausar Thompson 都上榜。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
+    "post": "/@w.g_balls/post/DhR-WcRk5Sq",
+    "age": "12/23",
+    "time": "2026-12-23T06:22:37.000Z",
+    "sum": "12/23 爆胎:McCain 投 11 中 3、RJ Barrett 投 16 中 4,還有 Ja'Kobe Walter 和 Allen Graves。沒有你的球員。"
+   },
+   {
+    "handle": "@fantasy_baskets_",
+    "label": "范特西籃球 Podcast",
+    "post": "/@fantasy_baskets_/post/DhP0QRxmnV6",
+    "age": "12/22",
+    "time": "2026-12-22T10:15:55.000Z",
+    "sum": "Booker 近 5 場平均 36.4 分、4.8 助攻,太陽 5 戰全勝,認為是有了正統控衛的效果。"
+   },
+   {
+    "handle": "@w.g_balls",
+    "label": "爆走爆胎整理",
     "post": "/@w.g_balls/post/DhPb0G1pMXc",
     "age": "12/22",
     "time": "2026-12-22T06:42:21.000Z",
     "sum": "12/22 爆走:LaMelo Ball、Doncic 各 39 分,Booker 40 分但出手 29 次;你的 Mobley 22 分 12 板也上榜。"
    },
    {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhPb0jApN7z",
+    "handle": "@emilyca95112",
+    "label": "灣區小市民",
+    "post": "/@emilyca95112/post/DhOVMjGmH87",
     "age": "12/22",
-    "time": "2026-12-22T06:42:25.000Z",
-    "sum": "續篇:你的 Kessler 17 分 20 板;Giddey 大三元、Jokic 12 助攻,對手 K-Town 的 Ware 12 分 10 板。"
-   },
-   {
-    "handle": "@w.g_balls",
-    "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhPb06iJIEf",
-    "age": "12/22",
-    "time": "2026-12-22T06:42:28.000Z",
-    "sum": "12/22 爆胎:你的 Brandon Miller 只有 7 分還有 5 失誤;對手 K-Town 的 Josh Hart 投 11 中 2、Cam Spencer 7 失誤。"
+    "time": "2026-12-21T20:25:17.000Z",
+    "sum": "閒聊:聖誕節 76 人對湖人的門票太貴,買不下手。"
    },
    {
     "handle": "@fantasy.moose",
@@ -2420,7 +2436,7 @@
     "post": "/@fantasy.moose/post/DhNPtdVmDkv",
     "age": "12/21",
     "time": "2026-12-21T10:18:06.000Z",
-    "sum": "聖誕週策略:週二換勇士、雷霆球員,週六再換週末背靠背的球隊,其餘額度留著防傷兵。推薦 Stirtz、Larsson;認為 Flemings、Mikel Brown Jr. 等新秀上場時間漸增,不該丟。"
+    "sum": "聖誕週策略:用 2 到 3 次加人吃比賽少的日子,週六換週末背靠背的球隊,其餘額度留著防傷兵。認為 Flemings、Mikel Brown Jr. 等新秀上場時間漸增,不該丟;也猜 Cade 回歸機會較大。"
    },
    {
     "handle": "@emilyca95112",
@@ -2428,7 +2444,7 @@
     "post": "/@emilyca95112/post/DhMv8rMGIuw",
     "age": "12/21",
     "time": "2026-12-21T05:40:34.000Z",
-    "sum": "Week 10 賽程:週三 30 隊全出賽、週四 0 場;勇士、雷霆週二和週五都有比賽,觀察 Bassey、Gui Santos、McCain、Stirtz。Embiid 約一週後再評估,可看 Adem Bona。"
+    "sum": "Week 10 賽程:週三 30 隊全出賽、週四 0 場、週五只有 5 場;勇士看 Bassey、Gui Santos,雷霆看 McCain、Stirtz。Embiid 約一週後再評估,可看 Adem Bona。"
    },
    {
     "handle": "@emilyca95112",
@@ -2437,14 +2453,6 @@
     "age": "12/21",
     "time": "2026-12-21T05:40:37.000Z",
     "sum": "續篇:Ajay Mitchell、Bitadze 本季報銷,雷霆後場看 McCain、Stirtz,魔術禁區看 Vucevic;Draymond 若續缺,Bassey 是本週不錯的禁區人選。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DhMv9a_GO4g",
-    "age": "12/21",
-    "time": "2026-12-21T05:40:40.000Z",
-    "sum": "續篇:PJ Washington 續缺看 Risacher,Kyrie 也缺就看 Walter Clayton Jr.;Jabari Smith Jr. 腳踝扭傷退場,Duren 後腿肌緊繃,Darryn Peterson 預計缺 1–2 週。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
@@ -2471,14 +2479,6 @@
     "sum": "認為金塊現在的老大是你的 Murray(33 分 10 助);看漲 Murray、Jokic,看跌 Caleb Martin、Christian Braun。"
    },
    {
-    "handle": "@fantasy_baskets_",
-    "label": "范特西籃球 Podcast",
-    "post": "/@fantasy_baskets_/post/DhCvUTJEgKK",
-    "age": "12/17",
-    "time": "2026-12-17T08:22:39.000Z",
-    "sum": "12/17 爆胎組:Mikal Bridges、Markkanen、Kyrie、Acuff Jr.、Suggs 等人命中率低落。"
-   },
-   {
     "handle": "@nbafantasybible",
     "label": "Yahoo 熱門榜",
     "post": "/@nbafantasybible/post/Dg7iRLXHyHL",
@@ -2488,7 +2488,7 @@
    }
   ],
   "search": [],
-  "skipped": "關鍵字搜尋未登入無法依時間排序,沒有做。@nbafantasybible 最新一篇是 12/14,本週尚未更新。"
+  "skipped": "關鍵字搜尋未登入無法依時間排序,沒有做。@nbafantasybible 最新一篇是 12/14,本週尚未更新。@fantasy.moose 除了 12/21 這篇,只看得到 10 月的釘選文。另略過兩篇與 fantasy 無關或太短的貼文。"
  },
  "roster": [
   [
@@ -3609,23 +3609,23 @@
  "todo": [
   {
    "lv": "建議",
-   "t": "Tari Eason 在 waiver,值得現在就申請",
-   "d": "原住民山莊 12/21 丟出來的。他是下週增補試算的第一名(下週 4 場),近 7 場平均 39,明顯高於本週名單上的自由球員。火箭本週比賽少,所以不會出現在本週首選,但拿來長期用比單週補場次划算。Waiver 要等處理,太晚申請可能被別隊先拿走。"
+   "t": "要長期補人,選 Grayson Allen,不用等 Tre Jones",
+   "d": "增補首選 Tre Jones 在 waiver,要申請、等處理,本週只剩 2 場、下週 3 場。Allen 是自由球員,加了立刻生效,本週剩 3 場、下週 4 場,本週試算只比 Jones 少 1.3 分,下週試算則是第一名。兩人近 7 場平均差不多(31 和 30.5)。"
   },
   {
    "lv": "建議",
-   "t": "本週補場次:Huerter 不輸首選 Aldama",
-   "d": "兩人預估增加分數只差 0.4,都是自由球員。Huerter 本週剩 4 場(Aldama 3 場),近況也不是靠隊友缺陣撐起來的;Aldama 的數字有一部分來自 Kyrie 缺陣。兩人週二(美國時間)都有比賽,剛好補你人最少的一天。"
+   "t": "想追分,把加人用在週五和週六",
+   "d": "你週五、週六各只有 5 人出賽,先發空位很多;週日已有 12 人,再加人多半坐板凳。做法是同一個名額用兩次:週三打完後換進週五有比賽的人(例如 Derrick Jones Jr. 或 Pritchard),週六開打前再換成週六有比賽的人(例如 Allen)。這樣用掉 2 次加人,本週還剩 6 次。"
   },
   {
    "lv": "留意",
-   "t": "丟 Flemings 前先想一下",
-   "d": "試算幾乎都建議換掉 Flemings,但他近期上場時間升到約 35 分鐘(之前約 25),近 7 場平均 27,比本季平均 19.1 高很多。Brandon Miller 近 7 場 23.8、本季 20.5,近況反而較差,不過他持有率 85%,丟了多半拿不回來。只為了補一兩場的話,不急著丟 Flemings。"
+   "t": "Mikel Brown Jr. 和 Flemings 不要只為一兩場丟掉",
+   "d": "試算最常建議換掉 Brown,但他近期上場約 32 分鐘(之前約 26),近 7 場 27.3;Flemings 約 35 分鐘(之前約 25),近 7 場 27.7,都比本季平均 19.1 高。Brandon Miller 近 7 場 21.3 反而最低,但持有率 85%,丟了多半拿不回來。要換 Brown,至少要連下週的場次一起算才划算。"
   },
   {
    "lv": "留意",
-   "t": "替 Cade 回歸留一個位置",
-   "d": "ESPN 預計 Cade 12/27 回歸,從 IR 移回來時要空出一個名額。這週撿的補場次球員可以當那個名額,到時直接丟掉。Mikel Brown Jr. 預計 12/23 回歸,但兩格 IR 已被 Cade 和 Kawhi 占滿,在那之前他會占一格板凳。"
+   "t": "週末兩邊都可能有傷兵回來",
+   "d": "ESPN 預計 Cade 12/27 回歸,活塞當天有比賽,從 IR 移回來要先空出一個名額,可以用補場次的那一格。對手的 Queta、Herro 預計 12/23、Jalen Johnson 預計 12/26 回歸,老鷹週六、週日都有比賽,所以對手週末可能比現在更強。日期都是預估,週五再看一次傷兵名單,決定要不要多加人。"
   }
  ],
  "autoAsof": "2026/12/23 16:33:54",
@@ -3638,7 +3638,7 @@
   "oppScore": 1192
  },
  "handAsof": {
-  "todo": "2026-12-22",
-  "threads": "2026-12-22"
+  "todo": "2026-12-23",
+  "threads": "2026-12-23"
  }
 }
