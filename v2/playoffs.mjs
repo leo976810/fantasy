@@ -93,9 +93,9 @@ export async function fetchPlayoffData(get, opts = {}) {
   return {
     asof: new Date().toISOString(), today, me, teams, pro, rounds, games, players,
     faOk: !!fa,
-    sched: { count: meta.settings && meta.settings.scheduleSettings && meta.settings.scheduleSettings.matchupPeriodCount,
-      len: meta.settings && meta.settings.scheduleSettings && meta.settings.scheduleSettings.playoffMatchupPeriodLength,
-      teams: meta.settings && meta.settings.scheduleSettings && meta.settings.scheduleSettings.playoffTeamCount },
+    sched: (() => { const ss = (meta.settings && meta.settings.scheduleSettings) || {}; const o = {};
+      Object.keys(ss).forEach(k => { if (k !== 'matchupPeriods') o[k] = ss[k]; });
+      const mp = ss.matchupPeriods || {}; o.mp = {}; Object.keys(mp).filter(k => +k >= 17).forEach(k => o.mp[k] = mp[k]); return o; })(),
   };
 }
 
