@@ -24,9 +24,39 @@ model: sonnet
    - `@nbafantasybible`(Yahoo 熱門加入/交易榜,英文)
    - `@emilyca95112`(灣區小市民,傷兵輪替觀察)
 
-   用內建瀏覽器逐一開 `https://www.threads.com/@<帳號>`,用 `get_page_text`(max_chars 3000)讀最新貼文,再用下面這段取得貼文連結與時間:
-   `[...new Set([...document.querySelectorAll('a[href*="/post/"]')].map(a=>a.getAttribute('href')).filter(h=>!h.includes('/media')))].slice(0,6).map(h=>{const t=document.querySelector('a[href="'+h+'"] time');return h+' '+(t?t.getAttribute('datetime'):'')})`
-   每個帳號取最新 2 到 3 篇,用自己的話各寫一句摘要(不要大段引用),`age` 寫發文日期(台北時間,例如 `11/12`),`time` 填上面那段取得的 datetime 原值;`apply-hand.mjs` 會依 `time` 把所有帳號混在一起、最新的排最上面,所以每篇都要有 `time`。關鍵字搜尋在未登入時無法依時間排序,`search` 留空並在 `skipped` 說明。讀不到就照實寫,不要編。
+   用 Playwright(未登入)一次讀完 6 個帳號,整段照抄執行,通常不到 30 秒。每個帳號會印出依時間排序的最新 3 篇(連結、datetime、內文);頁面第一篇可能是置頂舊文,所以一定要照時間排序:
+   ```bash
+   node - <<'EOF'
+   const { chromium } = require('playwright');
+   const ids = ['fantasy.moose', 'fantasy_baskets_', 'fantasytaiwanbaseball', 'w.g_balls', 'nbafantasybible', 'emilyca95112'];
+   (async () => {
+     const b = await chromium.launch();
+     const out = await Promise.all(ids.map(async id => {
+       const p = await b.newPage();
+       try {
+         await p.goto(`https://www.threads.com/@${id}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+         await p.waitForFunction(() => { const x = [...document.querySelectorAll('[data-pressable-container]')]; return x.length && x.every(e => e.innerText.trim()); }, null, { timeout: 20000 });
+         await p.waitForTimeout(2000);
+         const posts = await p.evaluate(id => {
+           const m = new Map();
+           for (const t of document.querySelectorAll(`a[href^="/@${id}/post/"] time`)) {
+             const a = t.closest('a'), h = a.getAttribute('href');
+             if (h.includes('/media') || m.has(h)) continue;
+             const box = a.closest('[data-pressable-container]');
+             m.set(h, { url: 'https://www.threads.com' + h, time: t.getAttribute('datetime'), text: (box ? box.innerText || box.textContent : '').replace(/\s+/g, ' ').slice(0, 700) });
+           }
+           return [...m.values()].sort((x, y) => y.time.localeCompare(x.time)).slice(0, 3);
+         }, id);
+         return { id, posts };
+       } catch (e) { return { id, error: e.message.split('\n')[0] }; }
+     }));
+     for (const r of out) console.log(JSON.stringify(r, null, 1));
+     await b.close();
+   })();
+   EOF
+   ```
+   雲端要用 `fantasy` 環境(已放行 `www.threads.com`、`static.cdninstagram.com`);圖片網域被擋不影響文字。出現 `error` 、`posts` 是空的或 `text` 是空的,重跑一次;還是一樣就當作讀不到。
+   每個帳號取最新 2 到 3 篇,用自己的話各寫一句摘要(不要大段引用),`age` 寫發文日期(台北時間,例如 `11/12`),`time` 填上面那段印出的 `time` 原值;`apply-hand.mjs` 會依 `time` 把所有帳號混在一起、最新的排最上面,所以每篇都要有 `time`。關鍵字搜尋在未登入時無法依時間排序,`search` 留空並在 `skipped` 說明。讀不到就照實寫,不要編。
 5. 寫 `todo`:2 到 4 條自動待辦沒有涵蓋的策略判斷(自動待辦已經有:先發調整、傷兵先發、增補首選、本週局勢、背靠背、上場時間變多/變少)。例如:增補首選是 waiver 還是自由球員的取捨、對手的傷兵回歸、本週輸贏差距與要不要多加人。數字一律取自 `brief.json`。**不要重寫會自動重算的預估數字**(本週預估得分、預估最終差距、勝率),它們每 4 小時就會變,手寫的會跟網站自動區塊對不上;要提就寫「見本週局勢」,只寫判斷與理由(例:對手週末人數多、要不要多加人)。
 6. 把內容寫成暫存檔 `hand.json`(放在 scratchpad,不要放進 repo),格式見 `apply-hand.mjs` 開頭的說明,然後:
    `node apply-hand.mjs <hand.json 的路徑>`
