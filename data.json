@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24 16:35(台北時間)",
+ "asof": "2026-12-25 16:35(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2385,20 +2385,36 @@
   "note": "未登入只能看到每個帳號最新幾篇,依發文時間排序。",
   "accounts": [
    {
+    "handle": "@emilyca95112",
+    "label": "灣區小市民",
+    "post": "/@emilyca95112/post/DhW6k_qkZHd",
+    "age": "12/25",
+    "time": "2026-12-25T04:25:51.000Z",
+    "sum": "平安夜沒有比賽,分享你的 Lendeborg 的聖誕願望:再來四個 Curry。輕鬆貼文,沒有陣容資訊。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "台灣 fantasy 漲跌幅榜",
+    "post": "/@fantasytaiwanbaseball/post/DhVreMlj9DU",
+    "age": "12/25",
+    "time": "2026-12-24T16:54:37.000Z",
+    "sum": "感嘆 Gobert 如果罰球準會有多可怕。"
+   },
+   {
     "handle": "@w.g_balls",
     "label": "爆走爆胎整理",
     "post": "/@w.g_balls/post/DhUhij9pKFj",
     "age": "12/24",
     "time": "2026-12-24T06:08:35.000Z",
-    "sum": "12/24 爆走:Flagg 39 分 15 助攻居首;你的 Brandon Miller 35 分、Harden 26 分 11 助攻也上榜。對手的 Mara 25 分、3 阻攻。"
+    "sum": "12/24 爆走:Flagg 39 分 15 助攻居首;你的 Brandon Miller 35 分、Harden 26 分 11 助攻上榜,自由球員 Camara 也有 25 分。"
    },
    {
     "handle": "@w.g_balls",
     "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhUhjYFJHmf",
+    "post": "/@w.g_balls/post/DhUhjA4JP9s",
     "age": "12/24",
-    "time": "2026-12-24T06:08:42.000Z",
-    "sum": "12/24 爆胎:Scoot Henderson 投 12 中 2、Edgecombe 投 14 中 3,自由球員 Pritchard 投 15 中 4。沒有你的球員。"
+    "time": "2026-12-24T06:08:39.000Z",
+    "sum": "爆走榜續頁:你的 Okongwu 投 11 中 7 拿 21 分;今天建議的 Saddiq Bey 有 16 分、6 籃板、4 抄截。"
    },
    {
     "handle": "@w.g_balls",
@@ -2430,39 +2446,7 @@
     "post": "/@fantasy.moose/post/DhNPtdVmDkv",
     "age": "12/21",
     "time": "2026-12-21T10:18:06.000Z",
-    "sum": "聖誕週策略:用 2 到 3 次加人吃比賽少的日子,週六換有比賽的人,其餘額度留著防傷兵。認為 Flemings、Mikel Brown Jr. 等新秀上場時間漸增,不該丟;也猜 Cade 回歸機會較大。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DhMv8rMGIuw",
-    "age": "12/21",
-    "time": "2026-12-21T05:40:34.000Z",
-    "sum": "Week 10 賽程:週四 0 場、週五只有 5 場;勇士看 Bassey、Gui Santos,雷霆看 McCain、Stirtz,兩隊週五、週日都有比賽。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DhMv9EtGJOT",
-    "age": "12/21",
-    "time": "2026-12-21T05:40:37.000Z",
-    "sum": "續篇:Ajay Mitchell、Bitadze 本季報銷,魔術禁區看 Vucevic;Draymond 若續缺,Bassey 是本週不錯的禁區人選。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DhMv9a_GO4g",
-    "age": "12/21",
-    "time": "2026-12-21T05:40:40.000Z",
-    "sum": "續篇:公鹿傷兵多,機會集中在 Burries 和 Dieng;獨行俠看 Risacher、Walter Clayton Jr.。Duren 腿後肌緊繃,回歸後仍要留意背靠背輪休。"
-   },
-   {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy 漲跌幅榜",
-    "post": "/@fantasytaiwanbaseball/post/DhLLON2EycF",
-    "age": "12/20",
-    "time": "2026-12-20T15:00:24.000Z",
-    "sum": "Cooper Flagg 19 歲最後一天砍下 48 分。"
+    "sum": "聖誕週策略:用 2 到 3 次加人吃比賽少的日子,週六換有比賽的人,其餘留著防傷兵。認為 Flemings、Mikel Brown Jr. 等新秀上場時間漸增,不該丟;也猜 Cade 回歸機會較大。"
    },
    {
     "handle": "@fantasy_baskets_",
@@ -2478,11 +2462,11 @@
     "post": "/@nbafantasybible/post/Dg7iRLXHyHL",
     "age": "12/14",
     "time": "2026-12-14T13:13:59.000Z",
-    "sum": "上週(12/14–20)背靠背清單,已過期;本週還沒有新貼文。"
+    "sum": "12/14–20 的背靠背清單,已過期;本週還沒有新貼文。"
    }
   ],
   "search": [],
-  "skipped": "關鍵字搜尋未登入無法依時間排序,沒有做。@nbafantasybible 最新一篇仍是 12/14。@fantasy.moose 除了 12/21 這篇,只看得到 10 月的舊文。另略過 @emilyca95112 與 fantasy 無關的閒聊,以及 @w.g_balls 的爆走榜續頁。"
+  "skipped": "關鍵字搜尋未登入無法依時間排序,沒有做。@nbafantasybible 最新一篇仍是 12/14;@fantasy.moose 除了 12/21 這篇只看得到 10 月舊文。略過 @emilyca95112 與 fantasy 無關的閒聊(該帳號 12/21 的賽程串今天已看不到),以及 @w.g_balls 的爆胎榜。"
  },
  "roster": [
   [
@@ -3591,24 +3575,24 @@
  ],
  "todo": [
   {
-   "lv": "建議",
-   "t": "目前落後 108 分,用同一個名額補週五和週六",
-   "d": "你週五、週六各只有 5 人出賽,先發空位很多;週日已有 12 人,再加人多半坐板凳。週五開打前先加 Derrick Jones Jr.(金塊,週五、週日有比賽)或 Pritchard(只剩週五一場,近 7 場 19.7,手感較差),週六開打前再換成週六有比賽的人。這樣用掉 2 次加人,本週還剩 4 次。"
+   "lv": "先做",
+   "t": "週五先加 Kris Dunn,週六再換成 Saddiq Bey",
+   "d": "目前落後 108 分,你週五、週六各只有 5 人出賽,空位很多。Dunn(金塊)週五有比賽,台灣時間 12/26 11:30 開打,近 7 場平均 33;打完後在週六比賽前換成 Bey(鵜鶘,12/27 07:00),他下週還有 4 場,可以直接留著。兩人都是自由球員,加了立刻生效。這樣用掉 2 次加人,本週還剩 4 次。"
   },
   {
    "lv": "建議",
-   "t": "週六那一格優先給 Saddiq Bey",
-   "d": "他是自由球員,週六有一場、下週 4 場,本週和下週的試算都是第一名。昨天建議的 Grayson Allen 現在被 ESPN 標 DTD(膝蓋,預計 12/26),先不要搶。如果只想多拿本週的分數,McConnell 和 Camara 週六、週日都有比賽。"
+   "t": "要空位就丟 Mikel Brown Jr.,Flemings 先留",
+   "d": "Brown 近 7 場 20.7,Flemings 是 26.3,兩人近期上場時間都超過 31 分鐘。代價是少了 Brown 週六、週日兩場,而且他上場時間正在增加,丟了可能撿不回來;看重長期潛力就不要動。"
+  },
+  {
+   "lv": "建議",
+   "t": "週五打完還落後,週六再多開一格",
+   "d": "週日你已有 12 人出賽,那天再加人多半坐板凳,剩下的加人次數用在週六比較值得。McConnell(溜馬)和 Camara(拓荒者)週六、週日都有比賽,試算分數接近。Grayson Allen 與 Coby White 目前都是 DTD,確認能打再考慮。如果週五已追近,就把次數留著防傷兵。"
   },
   {
    "lv": "留意",
-   "t": "要丟人的話,現在輪到 Mikel Brown Jr.",
-   "d": "昨天建議先留著他,但他近 7 場已掉到 21.3,低於 Flemings 的 26.3 和 Brandon Miller 的 28。Cade 回來時本來就要空出一個名額,提早丟 Brown 主要是少了他週六、週日兩場。代價是他近期上場約 33 分鐘,丟了可能撿不回來;看重長期潛力就不要動。"
-  },
-  {
-   "lv": "留意",
-   "t": "週日前確認 Cade,對手本週的援軍變少",
-   "d": "ESPN 仍預計 Cade 12/27 回歸,活塞當天有比賽,確定能打再從 IR 移回來,並先空出名額。對手的 Jalen Johnson 延到 12/29,Barnes 預計 12/28、Banchero 12/29,都趕不上本週;只有 Herro 可能在週日回來。日期都是預估。"
+   "t": "Cade 最快週日回來,先想好要空出誰",
+   "d": "ESPN 仍標 OUT,預計 12/27 回歸,活塞當天的比賽是台灣時間 12/28 08:00。確定能打再從 IR 移回來,屆時要再空出一個名額。對手的 Barnes、Banchero、Jalen Johnson 預計都趕不上本週,只有 Herro 可能週日回來。日期都是預估。"
   }
  ],
  "autoAsof": "2026/12/25 16:33:46",
@@ -3621,7 +3605,7 @@
   "oppScore": 1192
  },
  "handAsof": {
-  "todo": "2026-12-24",
-  "threads": "2026-12-24"
+  "todo": "2026-12-25",
+  "threads": "2026-12-25"
  }
 }
