@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01 16:36(台北時間)",
+ "asof": "2027-01-02 16:36(台北時間)",
  "league": {
   "note": "戰績、總得分取自 ESPN。球員數字是『今年/近 7 場/去年』的 fantasy 平均。點隊名可展開陣容,每位球員的評語是依這些數字自動整理(今年對去年、近 7 場趨勢、傷病),球隊整體判斷是我寫的。只有 4 場比賽的樣本,參考就好。",
   "you": [
@@ -2444,26 +2444,34 @@
    {
     "handle": "@w.g_balls",
     "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhpUkG6EwjA",
-    "age": "1/1",
-    "time": "2027-01-01T07:59:15.000Z",
-    "sum": "1/1 爆胎榜:你的 Brandon Miller 投 15 中 4 上榜。自由球員 Gillespie 投 10 中 2、Aaron Gordon 投 7 中 2,這兩天不急著撿。"
+    "post": "/@w.g_balls/post/DhryxuQk-Mi",
+    "age": "1/2",
+    "time": "2027-01-02T07:01:44.000Z",
+    "sum": "1/2 爆走榜:你的 Maxey 28 分 5 助攻上榜。全榜最高是 Herro 的 35 分,Paul George 在 Tatum 輪休時拿 33 分 8 籃板。"
    },
    {
     "handle": "@w.g_balls",
     "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhpUkiVkwbH",
-    "age": "1/1",
-    "time": "2027-01-01T07:59:19.000Z",
-    "sum": "1/1 爆走榜:你的 Jamal Murray 32 分 8 助攻上榜。對手有 Doncic 36 分 11 助攻、Alexander-Walker 32 分 9 助攻。全榜最高是 Mitchell 的 42 分。"
+    "post": "/@w.g_balls/post/DhryyNhk-1k",
+    "age": "1/2",
+    "time": "2027-01-02T07:01:48.000Z",
+    "sum": "1/2 爆走榜續篇:對手剛撿的 Vucevic 15 分 6 籃板上榜;LeBron 17 分 11 籃板 11 助攻大三元。"
    },
    {
     "handle": "@w.g_balls",
     "label": "爆走爆胎整理",
-    "post": "/@w.g_balls/post/DhpUlFIk6gK",
+    "post": "/@w.g_balls/post/DhryyqRE385",
+    "age": "1/2",
+    "time": "2027-01-02T07:01:52.000Z",
+    "sum": "1/2 爆胎榜:你的 Durant 投 13 中 5、7 失誤,Sarr 投 4 中 1 只拿 2 分。對手的 Markkanen 投 13 中 4。"
+   },
+   {
+    "handle": "@fantasytaiwanbaseball",
+    "label": "台灣 fantasy 漲跌幅榜",
+    "post": "/@fantasytaiwanbaseball/post/DhqJKcyj3Ui",
     "age": "1/1",
-    "time": "2027-01-01T07:59:23.000Z",
-    "sum": "1/1 爆走榜續篇:你的 Mobley 投 13 中 10,拿 21 分 10 籃板 3 阻攻。"
+    "time": "2027-01-01T15:38:52.000Z",
+    "sum": "調侃 Jalen Green 一場 7 失誤 0 助攻。他是自由球員,下週有 4 場,但近況不穩,不急著撿。"
    },
    {
     "handle": "@fantasytaiwanbaseball",
@@ -2472,14 +2480,6 @@
     "age": "1/1",
     "time": "2026-12-31T16:43:32.000Z",
     "sum": "新年祝賀,沒有 fantasy 資訊。"
-   },
-   {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy 漲跌幅榜",
-    "post": "/@fantasytaiwanbaseball/post/DhlBguojzOT",
-    "age": "12/30",
-    "time": "2026-12-30T15:55:48.000Z",
-    "sum": "短貼文說明星賽只支持「鷹盜」,沒寫是哪位球員,也沒有 fantasy 資訊。"
    },
    {
     "handle": "@fantasy.moose",
@@ -2506,28 +2506,12 @@
     "sum": "Draymond Green 確定被交易到巫師,整理他在勇士的生涯榮譽。"
    },
    {
-    "handle": "@fantasytaiwanbaseball",
-    "label": "台灣 fantasy 漲跌幅榜",
-    "post": "/@fantasytaiwanbaseball/post/Dhicvh5j81u",
-    "age": "12/29",
-    "time": "2026-12-29T15:56:02.000Z",
-    "sum": "調侃「狗貝」(應該是 Gobert)賽後受訪的造型,沒有 fantasy 資訊。"
-   },
-   {
     "handle": "@emilyca95112",
     "label": "灣區小市民",
     "post": "/@emilyca95112/post/DheuC7_mJvY",
     "age": "12/28",
     "time": "2026-12-28T05:10:16.000Z",
-    "sum": "本週預覽:鎖定週一、三、五比賽少的日子,最推薦塞爾提克和暴龍的球員,其次是火箭。現在只剩週五還用得上。"
-   },
-   {
-    "handle": "@emilyca95112",
-    "label": "灣區小市民",
-    "post": "/@emilyca95112/post/DheuC8aGL9m",
-    "age": "12/28",
-    "time": "2026-12-28T05:10:16.000Z",
-    "sum": "週一的傷兵更新,部分已過期:對手的 Doncic 已經復出。黃蜂的 Coby White 左鼠蹊拉傷,ESPN 現在預計 1/7 回歸。"
+    "sum": "本週預覽:建議鎖定週一、三、五比賽少的日子。這三天都打完了,本週已用不上。"
    },
    {
     "handle": "@fantasy_baskets_",
@@ -3653,23 +3637,23 @@
  "todo": [
   {
    "lv": "先做",
-   "t": "今晚睡前用 Naji Marshall 換掉 Brown",
-   "d": "目前 760 比 853 落後,7 次加人都還沒用。Mikel Brown Jr. 本週只剩週六 1 場,Marshall(獨行俠,自由球員)週五、週六都有,台灣 1/2 早上 9:30 開打前要加好。獨行俠週五缺人:Irving、P.J. Washington 確定不打,Flagg 列為 doubtful(多半不打),Marshall 的上場時間有機會增加。他起伏不小,最近 4 場是 35、16、8、25。Brown 昨天拿 36 分,但最近 5 場也有 5 分和 3 分,這週場次少才是換他的主因。"
+   "t": "今晚別撿 Kris Dunn,他週六禁賽",
+   "d": "增補首選和 streaming 試算把 Dunn(金塊)算成本週還有 2 場,其實只剩週日 1 場:他推了 Gobert 的臉,被聯盟禁賽一場,週六對尼克不能打。今晚用 Mikel Brown Jr. 換他,只會白白少掉 Brown 週六對勇士那場。"
+  },
+  {
+   "lv": "先做",
+   "t": "用 Brown 換 Matas Buzelis,為下週多拿一場",
+   "d": "Buzelis(公牛,SF/PF)預估場均 23.3,下週有 5 場;Brown 是 20.4、4 場。兩人週六都有比賽、週日都沒有,現在換不會少場次,也是用本週還剩的 7 次額度。他的 waiver 處理時間是台灣 1/2 下午 4 點,更新時 ESPN 仍標 waiver:變成自由球員就直接加,還沒變就送申請。公牛台灣 1/3 早上 9:00 開打,要在那之前換好。他最近 5 場是 14、19、30、16、24,並不是爆發型,好處主要在場次。"
   },
   {
    "lv": "建議",
-   "t": "週六打完看比分,再決定要不要換週日的人",
-   "d": "獨行俠週日沒比賽,你週日目前 7 人出賽,還有先發空位。如果差距還追得到,就把 Marshall 換成 Kris Dunn(金塊,週日對活塞),他最近 4 場是 43、24、22、15;備案是 Kevin Huerter(活塞)。如果勝負已定就留著 Marshall,他下週有 4 場,Dunn 只有 3 場。"
-  },
-  {
-   "lv": "建議",
-   "t": "不要為了多一場丟 Flemings",
-   "d": "Kingston Flemings 本週也只剩週六 1 場,換成 Reed Sheppard(火箭,週五、週日)可以多打一場。但 Flemings 最近 8 場最低也有 22 分,下週還有 4 場;Sheppard 最近兩場都是 42 分,再前兩場卻是 -3 和 5 分。為了追這一週丟掉穩定的新秀不划算。"
+   "t": "落後 208 分,不要為了追這週丟主力",
+   "d": "目前 839 比 1047。週六你有 10 人出賽,先發剛好排滿,多加人幾乎沒有空位;週日只有 7 人,最多再補 3 個先發,光靠補人追不回來。沒換到 Buzelis 的話,等週六打完再看:差距還追得到,就用 Brown 換 Dunn 打週日(台灣 1/4 早上 6:00 開打)。Flemings、Miller、Durant 都不要為了多一場丟掉。"
   },
   {
    "lv": "留意",
-   "t": "Tatum、Sarr 週五都不一定上,勇士週六有變動",
-   "d": "Jayson Tatum(輪休)和 Alex Sarr(拇指)週五都列為 questionable。塞爾提克週五、週六背靠背,Tatum 可能只打其中一場。兩人都缺的話,你週五只剩 Maxey 和 Durant,所以更需要先補 Marshall。對手的 Kyshawn George 和 Ace Bailey 週五確定不打,昨天寫 George 可能週五回來,已不成立。Lendeborg 週六看 Davis 首度為勇士出賽後的分工;Podziemski 至少缺陣兩週,可能抵消一部分影響。"
+   "t": "Kessler 生病,Tatum 週五輪休",
+   "d": "Walker Kessler 因病列為 questionable,湖人週六、週日背靠背,可能少打一場或兩場。Jayson Tatum 週五輪休沒打,週六對拓荒者較有機會上,但還沒確認(台灣 1/3 早上 11:00 開打)。對手的 Giddey 下背痙攣,週六也是 questionable;Ace Bailey 週五因髖部傷勢沒打。"
   }
  ],
  "autoAsof": "2027/1/2 16:33:38",
@@ -3682,7 +3666,7 @@
   "oppScore": 1196
  },
  "handAsof": {
-  "todo": "2027-01-01",
-  "threads": "2027-01-01"
+  "todo": "2027-01-02",
+  "threads": "2027-01-02"
  }
 }
